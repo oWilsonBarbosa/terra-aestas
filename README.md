@@ -29,7 +29,7 @@ em qualquer projeção pelo painel Export.
 
 Equirretangulares, 4096 × 2048, desenhados pelo mesmo código do painel Export. Ficam centrados em **9°W**, então as bordas
 caem em 171°E, o meridiano que corta menos terra: só pequenas ilhas e o gelo do polo sul, que nenhum corte evita porque
-C1 cobre o polo. No painel Export, use *centre* −9° para obter o mesmo enquadramento. Para outro centro:
+C1 cobre o polo. Na página, o Export usa o centro da vista de mapa: arraste o mapa plano até 9°W antes de exportar. Para outro centro:
 `CENTER=<graus> node --max-old-space-size=12000 tools/export-maps.mjs <orogen> terra-aestas.orogen <saída>`.
 
 | Arquivo | O quê | Escala |
