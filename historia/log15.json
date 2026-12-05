@@ -1,0 +1,1051 @@
+{
+ "seed": "9001",
+ "seafloor": {
+  "meanMyr": 81,
+  "medianMyr": 45,
+  "maxMyr": 1350,
+  "over150Pct": 15,
+  "over200Pct": 7,
+  "over300Pct": 4,
+  "over200Within1000kmOfCoastPct": 81,
+  "over200NearCoastBy": {
+   "passive": 33,
+   "active": 64,
+   "other": 3
+  },
+  "enteringTrenchesMedianMyr": 55
+ },
+ "founding": {
+  "count": 29,
+  "ageMedianMyr": 316,
+  "ageMinMyr": 125,
+  "ageMaxMyr": 988,
+  "over300": 16,
+  "lengthMedianKm": 4004,
+  "lastAt": 1168,
+  "list": [
+   {
+    "t": 198,
+    "ageMyr": 221,
+    "lengthKm": 4126,
+    "upper": 0,
+    "lower": 12
+   },
+   {
+    "t": 235,
+    "ageMyr": 260,
+    "lengthKm": 3762,
+    "upper": 7,
+    "lower": 12
+   },
+   {
+    "t": 245,
+    "ageMyr": 317,
+    "lengthKm": 3155,
+    "upper": 7,
+    "lower": 12
+   },
+   {
+    "t": 268,
+    "ageMyr": 205,
+    "lengthKm": 4004,
+    "upper": 7,
+    "lower": 12
+   },
+   {
+    "t": 379,
+    "ageMyr": 398,
+    "lengthKm": 4611,
+    "upper": 3,
+    "lower": 27
+   },
+   {
+    "t": 391,
+    "ageMyr": 313,
+    "lengthKm": 10193,
+    "upper": 3,
+    "lower": 29
+   },
+   {
+    "t": 459,
+    "ageMyr": 259,
+    "lengthKm": 19293,
+    "upper": 12,
+    "lower": 34
+   },
+   {
+    "t": 587,
+    "ageMyr": 367,
+    "lengthKm": 18323,
+    "upper": 19,
+    "lower": 41
+   },
+   {
+    "t": 591,
+    "ageMyr": 420,
+    "lengthKm": 10799,
+    "upper": 19,
+    "lower": 42
+   },
+   {
+    "t": 595,
+    "ageMyr": 270,
+    "lengthKm": 4732,
+    "upper": 19,
+    "lower": 43
+   },
+   {
+    "t": 603,
+    "ageMyr": 368,
+    "lengthKm": 2063,
+    "upper": 8,
+    "lower": 3
+   },
+   {
+    "t": 635,
+    "ageMyr": 251,
+    "lengthKm": 9586,
+    "upper": 3,
+    "lower": 49
+   },
+   {
+    "t": 641,
+    "ageMyr": 194,
+    "lengthKm": 2184,
+    "upper": 47,
+    "lower": 42
+   },
+   {
+    "t": 651,
+    "ageMyr": 340,
+    "lengthKm": 3034,
+    "upper": 47,
+    "lower": 42
+   },
+   {
+    "t": 652,
+    "ageMyr": 225,
+    "lengthKm": 3034,
+    "upper": 49,
+    "lower": 3
+   },
+   {
+    "t": 653,
+    "ageMyr": 253,
+    "lengthKm": 2063,
+    "upper": 50,
+    "lower": 23
+   },
+   {
+    "t": 663,
+    "ageMyr": 329,
+    "lengthKm": 2063,
+    "upper": 50,
+    "lower": 37
+   },
+   {
+    "t": 689,
+    "ageMyr": 236,
+    "lengthKm": 2184,
+    "upper": 23,
+    "lower": 50
+   },
+   {
+    "t": 808,
+    "ageMyr": 415,
+    "lengthKm": 16260,
+    "upper": 3,
+    "lower": 60
+   },
+   {
+    "t": 912,
+    "ageMyr": 913,
+    "lengthKm": 2306,
+    "upper": 71,
+    "lower": 23
+   },
+   {
+    "t": 932,
+    "ageMyr": 156,
+    "lengthKm": 2670,
+    "upper": 71,
+    "lower": 73
+   },
+   {
+    "t": 987,
+    "ageMyr": 988,
+    "lengthKm": 3276,
+    "upper": 80,
+    "lower": 23
+   },
+   {
+    "t": 1015,
+    "ageMyr": 402,
+    "lengthKm": 14197,
+    "upper": 37,
+    "lower": 83
+   },
+   {
+    "t": 1029,
+    "ageMyr": 125,
+    "lengthKm": 2791,
+    "upper": 82,
+    "lower": 69
+   },
+   {
+    "t": 1031,
+    "ageMyr": 399,
+    "lengthKm": 20143,
+    "upper": 37,
+    "lower": 84
+   },
+   {
+    "t": 1080,
+    "ageMyr": 381,
+    "lengthKm": 22934,
+    "upper": 79,
+    "lower": 87
+   },
+   {
+    "t": 1128,
+    "ageMyr": 316,
+    "lengthKm": 2063,
+    "upper": 89,
+    "lower": 23
+   },
+   {
+    "t": 1166,
+    "ageMyr": 163,
+    "lengthKm": 20628,
+    "upper": 90,
+    "lower": 92
+   },
+   {
+    "t": 1168,
+    "ageMyr": 481,
+    "lengthKm": 4732,
+    "upper": 90,
+    "lower": 92
+   }
+  ]
+ },
+ "trenchToday": {
+  "cells": 675,
+  "lengthKm": 67550,
+  "alongContinentPct": 19
+ },
+ "turns": {
+  "aroundFounding": {
+   "n": 43,
+   "medianDeg": 23,
+   "over30Pct": 33
+  },
+  "anyTime": {
+   "n": 1196,
+   "medianDeg": 19,
+   "over30Pct": 31
+  }
+ },
+ "closing": {
+  "medianCmYr": 3.7,
+  "p90CmYr": 8.7,
+  "maxCmYr": 15,
+  "atLeast8Pct": 13
+ },
+ "platesToday": [
+  {
+   "plate": 90,
+   "areaMkm2": 175.4,
+   "landPct": 46,
+   "ridgeKm": 44233,
+   "trenchKm": 5904,
+   "oceanAgeMedianMyr": 51,
+   "speedCmYr": 2.9,
+   "bornAt": 1130
+  },
+  {
+   "plate": 89,
+   "areaMkm2": 113.4,
+   "landPct": 21,
+   "ridgeKm": 18314,
+   "trenchKm": 8907,
+   "oceanAgeMedianMyr": 43,
+   "speedCmYr": 3.1,
+   "bornAt": 1120
+  },
+  {
+   "plate": 88,
+   "areaMkm2": 77.6,
+   "landPct": 34,
+   "ridgeKm": 20916,
+   "trenchKm": 6305,
+   "oceanAgeMedianMyr": 44,
+   "speedCmYr": 4.6,
+   "bornAt": 1100
+  },
+  {
+   "plate": 79,
+   "areaMkm2": 50.8,
+   "landPct": 47,
+   "ridgeKm": 14311,
+   "trenchKm": 2402,
+   "oceanAgeMedianMyr": 73,
+   "speedCmYr": 1.3,
+   "bornAt": 990
+  },
+  {
+   "plate": 82,
+   "areaMkm2": 28.8,
+   "landPct": 11,
+   "ridgeKm": 10908,
+   "trenchKm": 8807,
+   "oceanAgeMedianMyr": 43,
+   "speedCmYr": 7.4,
+   "bornAt": 1000
+  },
+  {
+   "plate": 86,
+   "areaMkm2": 22.9,
+   "landPct": 1,
+   "ridgeKm": 9907,
+   "trenchKm": 9607,
+   "oceanAgeMedianMyr": 55,
+   "speedCmYr": 4.8,
+   "bornAt": 1080
+  },
+  {
+   "plate": 91,
+   "areaMkm2": 20,
+   "landPct": 0,
+   "ridgeKm": 9507,
+   "trenchKm": 9007,
+   "oceanAgeMedianMyr": 24,
+   "speedCmYr": 8.1,
+   "bornAt": 1140
+  },
+  {
+   "plate": 92,
+   "areaMkm2": 10.7,
+   "landPct": 1,
+   "ridgeKm": 6805,
+   "trenchKm": 6805,
+   "oceanAgeMedianMyr": 179,
+   "speedCmYr": 1.2,
+   "bornAt": 1170
+  },
+  {
+   "plate": 87,
+   "areaMkm2": 7.9,
+   "landPct": 1,
+   "ridgeKm": 6505,
+   "trenchKm": 4403,
+   "oceanAgeMedianMyr": 13,
+   "speedCmYr": 8.5,
+   "bornAt": 1080
+  },
+  {
+   "plate": 1,
+   "areaMkm2": 2.1,
+   "landPct": 0,
+   "ridgeKm": 5504,
+   "trenchKm": 5404,
+   "oceanAgeMedianMyr": 1201,
+   "speedCmYr": 0
+  },
+  {
+   "plate": 94,
+   "areaMkm2": 0.5,
+   "landPct": 17,
+   "ridgeKm": 701,
+   "trenchKm": 0,
+   "oceanAgeMedianMyr": 30,
+   "speedCmYr": 4.2,
+   "bornAt": 1200
+  },
+  {
+   "plate": 68,
+   "areaMkm2": 0,
+   "landPct": 50,
+   "ridgeKm": 100,
+   "trenchKm": 0,
+   "oceanAgeMedianMyr": 0,
+   "speedCmYr": 0.2,
+   "bornAt": 900
+  }
+ ],
+ "background": [
+  1
+ ],
+ "oceanPlates": {
+  "everOceanOnly": 15,
+  "died": 15,
+  "lifeMedianMyr": 50,
+  "diedUnder100Myr": 14,
+  "diedUnder100MyrMaxMkm2": [
+   59.3,
+   27,
+   24.8,
+   21.4,
+   20.3,
+   18.2,
+   16.2,
+   11.8
+  ]
+ },
+ "ridges": {
+  "lengthKm": 147709,
+  "within500kmOfOwnTrenchPct": 37,
+  "within1000kmPct": 61,
+  "within1000kmAndTrenchOnContinentKm": 9207,
+  "flatSlabEvents": 105,
+  "flatSlabLast200": 18
+ },
+ "arcsAtSea": [
+  {
+   "areaMkm2": 12.56,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": false,
+   "closingCmYr": 5.8,
+   "docksInMyr": 2,
+   "ageMyr": 384,
+   "at": [
+    31,
+    41
+   ],
+   "continentMkm2": 25.4
+  },
+  {
+   "areaMkm2": 0.06,
+   "kmToContinent": 701,
+   "kmToAnyLand": 701,
+   "samePlate": false,
+   "closingCmYr": 5.3,
+   "docksInMyr": 13,
+   "ageMyr": 34,
+   "at": [
+    -50.1,
+    -171.8
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.06,
+   "kmToContinent": 300,
+   "kmToAnyLand": 300,
+   "samePlate": false,
+   "closingCmYr": 2.2,
+   "docksInMyr": 14,
+   "ageMyr": 7,
+   "at": [
+    -50.9,
+    -77.3
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.06,
+   "kmToContinent": 1401,
+   "kmToAnyLand": 1401,
+   "samePlate": false,
+   "closingCmYr": 5.9,
+   "docksInMyr": 24,
+   "ageMyr": 19,
+   "at": [
+    -41,
+    178.3
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.65,
+   "kmToContinent": 1701,
+   "kmToAnyLand": 1701,
+   "samePlate": false,
+   "closingCmYr": 6.8,
+   "docksInMyr": 25,
+   "ageMyr": 128,
+   "at": [
+    -23.8,
+    -160.8
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.13,
+   "kmToContinent": 1501,
+   "kmToAnyLand": 1501,
+   "samePlate": false,
+   "closingCmYr": 4.2,
+   "docksInMyr": 36,
+   "ageMyr": 149,
+   "at": [
+    -6.1,
+    -163.1
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.15,
+   "kmToContinent": 2102,
+   "kmToAnyLand": 2102,
+   "samePlate": false,
+   "closingCmYr": 4.8,
+   "docksInMyr": 44,
+   "ageMyr": 15,
+   "at": [
+    44.3,
+    45.1
+   ],
+   "continentMkm2": 25.4
+  },
+  {
+   "areaMkm2": 0.08,
+   "kmToContinent": 3603,
+   "kmToAnyLand": 3603,
+   "samePlate": false,
+   "closingCmYr": 8.1,
+   "docksInMyr": 44,
+   "ageMyr": 137,
+   "at": [
+    26.2,
+    178.2
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 4103,
+   "kmToAnyLand": 4103,
+   "samePlate": false,
+   "closingCmYr": 8.2,
+   "docksInMyr": 50,
+   "ageMyr": 109,
+   "at": [
+    20.7,
+    178.7
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.34,
+   "kmToContinent": 801,
+   "kmToAnyLand": 801,
+   "samePlate": false,
+   "closingCmYr": 1.6,
+   "docksInMyr": 50,
+   "ageMyr": 51,
+   "at": [
+    8.1,
+    -145.5
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 2.63,
+   "kmToContinent": 2402,
+   "kmToAnyLand": 2402,
+   "samePlate": false,
+   "closingCmYr": 1.8,
+   "docksInMyr": 131,
+   "ageMyr": 30,
+   "at": [
+    16.6,
+    -170.5
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.05,
+   "kmToContinent": 3903,
+   "kmToAnyLand": 3903,
+   "samePlate": false,
+   "closingCmYr": 2.8,
+   "docksInMyr": 137,
+   "ageMyr": 105,
+   "at": [
+    17.6,
+    -180
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 2202,
+   "kmToAnyLand": 2102,
+   "samePlate": false,
+   "closingCmYr": 0.6,
+   "docksInMyr": 341,
+   "ageMyr": 7,
+   "at": [
+    51.7,
+    47
+   ],
+   "continentMkm2": 25.4
+  },
+  {
+   "areaMkm2": 7.8,
+   "kmToContinent": 1201,
+   "kmToAnyLand": 1201,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 249,
+   "at": [
+    49.5,
+    169.5
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.78,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 368,
+   "at": [
+    69.3,
+    -85.7
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.54,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 601,
+   "at": [
+    50.8,
+    -7.7
+   ],
+   "continentMkm2": 25.4
+  },
+  {
+   "areaMkm2": 0.14,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 373,
+   "at": [
+    47.1,
+    -130.3
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 300,
+   "kmToAnyLand": 300,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 361,
+   "at": [
+    46.8,
+    -136.2
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.14,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": false,
+   "closingCmYr": -1.5,
+   "docksInMyr": null,
+   "ageMyr": 102,
+   "at": [
+    30.1,
+    15.1
+   ],
+   "continentMkm2": 25.4
+  },
+  {
+   "areaMkm2": 0.08,
+   "kmToContinent": 1701,
+   "kmToAnyLand": 1701,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 581,
+   "at": [
+    20.8,
+    -149.3
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 11.3,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 271,
+   "at": [
+    -10.5,
+    119.5
+   ],
+   "continentMkm2": 11.5
+  },
+  {
+   "areaMkm2": 0.1,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 161,
+   "at": [
+    9.9,
+    74
+   ],
+   "continentMkm2": 11.5
+  },
+  {
+   "areaMkm2": 2.15,
+   "kmToContinent": 2202,
+   "kmToAnyLand": 2001,
+   "samePlate": false,
+   "closingCmYr": -0.9,
+   "docksInMyr": null,
+   "ageMyr": 62,
+   "at": [
+    -15.6,
+    177.8
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 245,
+   "at": [
+    -6.9,
+    -144.1
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 19,
+   "at": [
+    -8,
+    -119.1
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 102,
+   "at": [
+    -11.6,
+    88
+   ],
+   "continentMkm2": 11.5
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 137,
+   "at": [
+    -12.3,
+    -144.1
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.46,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 22,
+   "at": [
+    -16.1,
+    -131.4
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.05,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 133,
+   "at": [
+    -16.6,
+    -138.9
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.06,
+   "kmToContinent": 801,
+   "kmToAnyLand": 801,
+   "samePlate": false,
+   "closingCmYr": -4.2,
+   "docksInMyr": null,
+   "ageMyr": 22,
+   "at": [
+    -16.1,
+    -151.3
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.08,
+   "kmToContinent": 1501,
+   "kmToAnyLand": 1501,
+   "samePlate": false,
+   "closingCmYr": -4.7,
+   "docksInMyr": null,
+   "ageMyr": 55,
+   "at": [
+    -20.2,
+    160.6
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.11,
+   "kmToContinent": 500,
+   "kmToAnyLand": 500,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 62,
+   "at": [
+    -19.9,
+    32.8
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.09,
+   "kmToContinent": 701,
+   "kmToAnyLand": 701,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 120,
+   "at": [
+    -23.1,
+    -135.8
+   ],
+   "continentMkm2": 33.9
+  },
+  {
+   "areaMkm2": 0.15,
+   "kmToContinent": 2202,
+   "kmToAnyLand": 2202,
+   "samePlate": false,
+   "closingCmYr": -1.7,
+   "docksInMyr": null,
+   "ageMyr": 32,
+   "at": [
+    -29,
+    -167.9
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.08,
+   "kmToContinent": 400,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 245,
+   "at": [
+    -32.5,
+    92.1
+   ],
+   "continentMkm2": 11.5
+  },
+  {
+   "areaMkm2": 0.05,
+   "kmToContinent": 1001,
+   "kmToAnyLand": 1001,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 281,
+   "at": [
+    -36.4,
+    82.4
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 1301,
+   "kmToAnyLand": 1301,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 11,
+   "at": [
+    -39,
+    -59.6
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.6,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 42,
+   "at": [
+    -41.6,
+    162.2
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.09,
+   "kmToContinent": 901,
+   "kmToAnyLand": 901,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 11,
+   "at": [
+    -41.1,
+    -65.6
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.08,
+   "kmToContinent": 1001,
+   "kmToAnyLand": 1001,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 11,
+   "at": [
+    -41.1,
+    -72.7
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.04,
+   "kmToContinent": 1201,
+   "kmToAnyLand": 1201,
+   "samePlate": false,
+   "closingCmYr": -0.2,
+   "docksInMyr": null,
+   "ageMyr": 3,
+   "at": [
+    -42,
+    -152.6
+   ],
+   "continentMkm2": 43.7
+  },
+  {
+   "areaMkm2": 0.13,
+   "kmToContinent": 100,
+   "kmToAnyLand": 100,
+   "samePlate": true,
+   "closingCmYr": 0,
+   "docksInMyr": null,
+   "ageMyr": 34,
+   "at": [
+    -44.8,
+    -89.1
+   ],
+   "continentMkm2": 43.7
+  }
+ ],
+ "accretion": {
+  "docks": 246,
+  "arcDocks": 234,
+  "arcDockMkm2": 222.9,
+  "contDockMkm2": 3.4,
+  "arcDockMedianMkm2": 0.19,
+  "arcDockMaxMkm2": 24.14,
+  "arcScrapeMkm2": 4.2,
+  "arcCollapseMkm2": 38.6,
+  "isleMergeMkm2": 2.1
+ },
+ "continents": [
+  {
+   "c": "C1",
+   "areaMkm2": 43.7,
+   "arcPct": 0,
+   "laterUnitsPct": 52,
+   "accretedWidthKm": {
+    "median": 400,
+    "p90": 901,
+    "max": 1901
+   }
+  },
+  {
+   "c": "C2",
+   "areaMkm2": 33.9,
+   "arcPct": 0,
+   "laterUnitsPct": 54,
+   "accretedWidthKm": {
+    "median": 300,
+    "p90": 1101,
+    "max": 2502
+   }
+  },
+  {
+   "c": "C3",
+   "areaMkm2": 25.4,
+   "arcPct": 0,
+   "laterUnitsPct": 22,
+   "accretedWidthKm": {
+    "median": 100,
+    "p90": 400,
+    "max": 600
+   }
+  },
+  {
+   "c": "C4",
+   "areaMkm2": 11.5,
+   "arcPct": 0,
+   "laterUnitsPct": 58,
+   "accretedWidthKm": {
+    "median": 500,
+    "p90": 1601,
+    "max": 2402
+   }
+  }
+ ],
+ "arcNearContinentPct": 4
+}
