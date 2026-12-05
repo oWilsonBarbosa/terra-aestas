@@ -2,7 +2,7 @@
 
 A Terra Aestas é a semente 9001 do World Orogen (v3.0.1), mantida como está. Onde o gerador simplifica a tectônica que o
 Worldbuilder's Log descreve, o cânone registra o desvio aqui em vez de mudar o mundo. Mudar a física do gerador refaria
-a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão do Log 9; o desvio 6 entrou na revisão do Log 13.
+a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão do Log 9; o desvio 6 entrou na revisão do Log 13 e o 7 na do Log 14.
 
 | # | Desvio | O que o Log descreve | Na Terra Aestas | Como o cânone lê |
 |---|---|---|---|---|
@@ -12,5 +12,6 @@ a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão d
 | 4 | Ciclo longo | 300–500 Ma entre supercontinentes | 990 Ma entre S1 e S2 (o próprio gerador previa ~690) | S2 se reuniu aos poucos, de 780 a 1080 Ma; o cânone conta essa reunião lenta |
 | 5 | Fundo de mar antigo | Quase nada passa de 200 Ma | 7,5 % do fundo passa de 200 Ma, parte desde o início | Bacias presas, nunca subduzidas, como o Mediterrâneo oriental na Terra |
 | 6 | Quebra rápida e em cascata | Os continentes saem do supercontinente a cerca de 3 cm/ano; a segunda quebra vem 100 Ma depois da primeira, com fossas novas junto do rifte | Os crátons saem a 4–6 cm/ano (Log 11); a segunda quebra vem 44 Ma depois (Log 13); as aberturas chegam a 7–8 cm/ano somando os dois lados; logo depois da segunda quebra só 23 % da frente do grupo que saiu tem fossa | O S1 se desfaz depressa, em cascata, empurrado pelos dois lados; as fossas novas se formam aos poucos, em dezenas de milhões de anos |
+| 7 | Poucos microcontinentes, quase todos de arco | Riftes reabrem linhas fracas e lascam a margem; vários microcontinentes sobrevivem até hoje (Zelândia, Seychelles, Kerguelen) | A quebra de S1 não solta nenhum; os que existem (450–750 Ma) são quase todos arcos amadurecidos e reencostam em menos de 50 Ma; hoje só restam fragmentos de até 0,23 Mkm² (Log 14) | Os riftes levam toda a crosta da margem junto (desvio 6); a u31, que vagou 270 Ma, é o microcontinente histórico, e a u30 é o resto que sobrou hoje |
 
-Detalhes e números: os Logs 9, 11 e 13 da Terra Aestas e `historia/log9.json`, `log11.json` e `log13.json` (gerados pelos scripts em `tools/avaliacao/`).
+Detalhes e números: os Logs 9, 11, 13 e 14 da Terra Aestas e `historia/log9.json`, `log11.json`, `log13.json` e `log14.json` (gerados pelos scripts em `tools/avaliacao/`).
