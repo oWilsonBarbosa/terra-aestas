@@ -1,0 +1,214 @@
+{
+ "seed": "9001",
+ "nearKm": 1200,
+ "pairs": [
+  {
+   "pair": "K4|K11",
+   "s1GapKm": 960,
+   "parts": 60,
+   "meetsAgain": 380,
+   "open50": 8.4,
+   "open100": 5.3,
+   "maxTurn10": 9,
+   "closesWithin100": true
+  },
+  {
+   "pair": "K2|K7",
+   "s1GapKm": 1097,
+   "parts": 200,
+   "meetsAgain": 210,
+   "open50": -0.1,
+   "open100": 0,
+   "maxTurn10": 11,
+   "closesWithin100": true
+  },
+  {
+   "pair": "K4|K7",
+   "s1GapKm": 1155,
+   "parts": 200,
+   "meetsAgain": 220,
+   "open50": 2.8,
+   "open100": 1.6,
+   "maxTurn10": 4,
+   "closesWithin100": false
+  },
+  {
+   "pair": "K4|K13",
+   "s1GapKm": 1147,
+   "parts": 200,
+   "meetsAgain": 220,
+   "open50": 3.9,
+   "open100": 2.1,
+   "maxTurn10": 10,
+   "closesWithin100": false
+  },
+  {
+   "pair": "K1|K8",
+   "s1GapKm": 1143,
+   "parts": 310,
+   "meetsAgain": 600,
+   "open50": 7.4,
+   "open100": 5.8,
+   "maxTurn10": 5,
+   "closesWithin100": false
+  },
+  {
+   "pair": "K8|K9",
+   "s1GapKm": 954,
+   "parts": 310,
+   "meetsAgain": 600,
+   "open50": 7.8,
+   "open100": 5.4,
+   "maxTurn10": 6,
+   "closesWithin100": false
+  },
+  {
+   "pair": "K1|K9",
+   "s1GapKm": 1075,
+   "parts": 780,
+   "meetsAgain": null,
+   "open50": 3.5,
+   "open100": 3,
+   "maxTurn10": 3,
+   "closesWithin100": false
+  },
+  {
+   "pair": "K3|K5",
+   "s1GapKm": 845,
+   "parts": 1100,
+   "meetsAgain": null,
+   "open50": 5.5,
+   "open100": 3.1,
+   "maxTurn10": 7,
+   "closesWithin100": true
+  },
+  {
+   "pair": "K12|K14",
+   "s1GapKm": 929,
+   "parts": null
+  }
+ ],
+ "groupCount": [
+  [
+   0,
+   1
+  ],
+  [
+   10,
+   2
+  ],
+  [
+   20,
+   2
+  ],
+  [
+   30,
+   2
+  ],
+  [
+   40,
+   2
+  ],
+  [
+   50,
+   2
+  ],
+  [
+   60,
+   3
+  ],
+  [
+   70,
+   3
+  ],
+  [
+   80,
+   3
+  ],
+  [
+   90,
+   3
+  ],
+  [
+   100,
+   3
+  ],
+  [
+   110,
+   3
+  ],
+  [
+   120,
+   3
+  ],
+  [
+   130,
+   3
+  ],
+  [
+   140,
+   3
+  ],
+  [
+   150,
+   4
+  ],
+  [
+   160,
+   5
+  ],
+  [
+   170,
+   5
+  ],
+  [
+   180,
+   5
+  ],
+  [
+   190,
+   5
+  ],
+  [
+   200,
+   6
+  ]
+ ],
+ "rifts": [
+  {
+   "t": 2,
+   "cause": "tension",
+   "lengthKm": 2791,
+   "plate": 0,
+   "fresh": 2
+  },
+  {
+   "t": 46,
+   "cause": "tension",
+   "lengthKm": 6310,
+   "plate": 0,
+   "fresh": 3
+  },
+  {
+   "t": 142,
+   "cause": "tension",
+   "lengthKm": 6795,
+   "plate": 3,
+   "fresh": 6
+  },
+  {
+   "t": 153,
+   "cause": "overdue",
+   "lengthKm": 2427,
+   "plate": 2,
+   "fresh": 8
+  },
+  {
+   "t": 186,
+   "cause": "overdue",
+   "lengthKm": 4732,
+   "plate": 0,
+   "fresh": 12
+  }
+ ]
+}
