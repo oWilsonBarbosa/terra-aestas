@@ -1,0 +1,599 @@
+{
+ "seed": "9001",
+ "arcRule": {
+  "arcs": 42,
+  "totalKm": 52900,
+  "areaMkm2": 42.2,
+  "ruleMkm2": 5.2,
+  "ratioMedian": 7.6,
+  "biggest": [
+   {
+    "at": [
+     31,
+     41
+    ],
+    "lengthKm": 6939,
+    "ageMyr": 384,
+    "areaMkm2": 12.56,
+    "ruleMkm2": 1.334,
+    "ratio": 9.4,
+    "widthKm": 1810,
+    "ruleWidthKm": 192,
+    "kmToLand": 100
+   },
+   {
+    "at": [
+     -10.5,
+     119.5
+    ],
+    "lengthKm": 6607,
+    "ageMyr": 271,
+    "areaMkm2": 11.3,
+    "ruleMkm2": 0.894,
+    "ratio": 12.6,
+    "widthKm": 1710,
+    "ruleWidthKm": 135,
+    "kmToLand": 3002
+   },
+   {
+    "at": [
+     49.5,
+     169.5
+    ],
+    "lengthKm": 8889,
+    "ageMyr": 249,
+    "areaMkm2": 7.8,
+    "ruleMkm2": 1.105,
+    "ratio": 7.1,
+    "widthKm": 878,
+    "ruleWidthKm": 124,
+    "kmToLand": 1601
+   },
+   {
+    "at": [
+     16.6,
+     -170.5
+    ],
+    "lengthKm": 3115,
+    "ageMyr": 30,
+    "areaMkm2": 2.63,
+    "ruleMkm2": 0.047,
+    "ratio": 55.4,
+    "widthKm": 843,
+    "ruleWidthKm": 15,
+    "kmToLand": 3002
+   },
+   {
+    "at": [
+     -15.6,
+     177.8
+    ],
+    "lengthKm": 4633,
+    "ageMyr": 62,
+    "areaMkm2": 2.15,
+    "ruleMkm2": 0.145,
+    "ratio": 14.9,
+    "widthKm": 465,
+    "ruleWidthKm": 31,
+    "kmToLand": 4103
+   },
+   {
+    "at": [
+     69.3,
+     -85.7
+    ],
+    "lengthKm": 1597,
+    "ageMyr": 368,
+    "areaMkm2": 0.78,
+    "ruleMkm2": 0.294,
+    "ratio": 2.6,
+    "widthKm": 487,
+    "ruleWidthKm": 184,
+    "kmToLand": 1401
+   }
+  ]
+ },
+ "meetings": [
+  {
+   "t": 210,
+   "a": [
+    "K7",
+    "K13"
+   ],
+   "b": [
+    "K2"
+   ],
+   "more": 0,
+   "cratonGapKm": 2756,
+   "closingCmYr": -0.1
+  },
+  {
+   "t": 220,
+   "a": [
+    "K2",
+    "K7",
+    "K13"
+   ],
+   "b": [
+    "K4"
+   ],
+   "more": 0,
+   "cratonGapKm": 2633,
+   "closingCmYr": 0.6
+  },
+  {
+   "t": 330,
+   "a": [
+    "K10",
+    "K12",
+    "K14"
+   ],
+   "b": [
+    "K6"
+   ],
+   "more": 0,
+   "cratonGapKm": 3259,
+   "closingCmYr": 3.8
+  },
+  {
+   "t": 380,
+   "a": [
+    "K4"
+   ],
+   "b": [
+    "K11"
+   ],
+   "more": 0,
+   "cratonGapKm": 2595,
+   "closingCmYr": 7.3
+  },
+  {
+   "t": 390,
+   "a": [
+    "K2",
+    "K7",
+    "K13"
+   ],
+   "b": [
+    "K3",
+    "K5"
+   ],
+   "more": 0,
+   "cratonGapKm": 4188,
+   "closingCmYr": 7
+  },
+  {
+   "t": 410,
+   "a": [
+    "K6",
+    "K10",
+    "K12",
+    "K14"
+   ],
+   "b": [
+    "K8"
+   ],
+   "more": 0,
+   "cratonGapKm": 4965,
+   "closingCmYr": 2.7
+  },
+  {
+   "t": 470,
+   "a": [
+    "K2",
+    "K3",
+    "K5",
+    "K7",
+    "K13"
+   ],
+   "b": [
+    "K4"
+   ],
+   "more": 0,
+   "cratonGapKm": 4685,
+   "closingCmYr": 2.8
+  },
+  {
+   "t": 560,
+   "a": [
+    "K1",
+    "K9"
+   ],
+   "b": [
+    "K10"
+   ],
+   "more": 0,
+   "cratonGapKm": 4137,
+   "closingCmYr": 5.7
+  },
+  {
+   "t": 560,
+   "a": [
+    "K2",
+    "K3",
+    "K5",
+    "K7",
+    "K13"
+   ],
+   "b": [
+    "K11"
+   ],
+   "more": 0,
+   "cratonGapKm": 2450,
+   "closingCmYr": 0.6
+  },
+  {
+   "t": 630,
+   "a": [
+    "K2",
+    "K3",
+    "K5",
+    "K7",
+    "K11",
+    "K13"
+   ],
+   "b": [
+    "K4"
+   ],
+   "more": 0,
+   "cratonGapKm": 4243,
+   "closingCmYr": 4.8
+  },
+  {
+   "t": 740,
+   "a": [
+    "K2",
+    "K4",
+    "K7",
+    "K11",
+    "K13"
+   ],
+   "b": [
+    "K3",
+    "K5"
+   ],
+   "more": 0,
+   "cratonGapKm": 3154,
+   "closingCmYr": -3.3
+  },
+  {
+   "t": 760,
+   "a": [
+    "K12",
+    "K14"
+   ],
+   "b": [
+    "K6"
+   ],
+   "more": 0,
+   "cratonGapKm": 4119,
+   "closingCmYr": -0.6
+  },
+  {
+   "t": 780,
+   "a": [
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K7",
+    "K11",
+    "K13"
+   ],
+   "b": [
+    "K6",
+    "K12",
+    "K14"
+   ],
+   "more": 0,
+   "cratonGapKm": 4646,
+   "closingCmYr": 1.7
+  },
+  {
+   "t": 840,
+   "a": [
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K7",
+    "K11",
+    "K13"
+   ],
+   "b": [
+    "K1",
+    "K10"
+   ],
+   "more": 0,
+   "cratonGapKm": 4544,
+   "closingCmYr": 3.8
+  },
+  {
+   "t": 920,
+   "a": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K10",
+    "K11"
+   ],
+   "b": [
+    "K6",
+    "K7",
+    "K12",
+    "K13",
+    "K14"
+   ],
+   "more": 0,
+   "cratonGapKm": 2388,
+   "closingCmYr": 1.1
+  },
+  {
+   "t": 1120,
+   "a": [
+    "K3",
+    "K10"
+   ],
+   "b": [
+    "K8"
+   ],
+   "more": 0,
+   "cratonGapKm": 3444,
+   "closingCmYr": 8.8
+  }
+ ],
+ "allMeetings": 22,
+ "overlap": {
+  "landPeakMkm2": 3.29,
+  "landPeakAt": 1000,
+  "landMedianMkm2": 0.42,
+  "cratonPeakMkm2": 1.52,
+  "cratonPeakAt": 1020,
+  "framesWithCratonOver": 43,
+  "frames": 121,
+  "nowLandMkm2": 1.29
+ },
+ "rigidity": {
+  "pairsTogether50": 169,
+  "driftMedianKm": 1177,
+  "driftMaxKm": 4900,
+  "S1": {
+   "median": 139,
+   "max": 2334
+  },
+  "S2": {
+   "median": 1844,
+   "max": 4900
+  },
+  "largest": [
+   {
+    "pair": "K3|K4",
+    "from": 740,
+    "to": 1090,
+    "driftKm": 4900,
+    "startKm": 8319
+   },
+   {
+    "pair": "K4|K5",
+    "from": 740,
+    "to": 1200,
+    "driftKm": 4385,
+    "startKm": 6586
+   },
+   {
+    "pair": "K3|K4",
+    "from": 630,
+    "to": 710,
+    "driftKm": 4168,
+    "startKm": 12013
+   },
+   {
+    "pair": "K4|K5",
+    "from": 630,
+    "to": 710,
+    "driftKm": 4129,
+    "startKm": 10251
+   },
+   {
+    "pair": "K4|K13",
+    "from": 630,
+    "to": 870,
+    "driftKm": 4065,
+    "startKm": 8069
+   },
+   {
+    "pair": "K3|K11",
+    "from": 740,
+    "to": 1090,
+    "driftKm": 3929,
+    "startKm": 7429
+   }
+  ]
+ },
+ "collisions": 41,
+ "sutures": [
+  {
+   "t": 228,
+   "afterMyr": 40,
+   "frontKm": 1366,
+   "shorteningKm": 0,
+   "maxIndentKm": 1261,
+   "gapMkm2": 0.43,
+   "why": "stalled"
+  },
+  {
+   "t": 374,
+   "afterMyr": 40,
+   "frontKm": 2732,
+   "shorteningKm": 243,
+   "maxIndentKm": 841,
+   "gapMkm2": 0.56,
+   "why": "stalled"
+  },
+  {
+   "t": 452,
+   "afterMyr": 62,
+   "frontKm": 4203,
+   "shorteningKm": 1630,
+   "maxIndentKm": 736,
+   "gapMkm2": 1.15,
+   "why": "shortening"
+  },
+  {
+   "t": 586,
+   "afterMyr": 86,
+   "frontKm": 7461,
+   "shorteningKm": 2477,
+   "maxIndentKm": 420,
+   "gapMkm2": 4.56,
+   "why": "shortening"
+  },
+  {
+   "t": 632,
+   "afterMyr": 24,
+   "frontKm": 2942,
+   "shorteningKm": 17,
+   "maxIndentKm": 946,
+   "gapMkm2": 2.03,
+   "why": "stalled"
+  },
+  {
+   "t": 732,
+   "afterMyr": 101,
+   "frontKm": 5780,
+   "shorteningKm": 2322,
+   "maxIndentKm": 1051,
+   "gapMkm2": 0.45,
+   "why": "stalled"
+  },
+  {
+   "t": 872,
+   "afterMyr": 54,
+   "frontKm": 2522,
+   "shorteningKm": 1584,
+   "maxIndentKm": 315,
+   "gapMkm2": 0.56,
+   "why": "shortening"
+  },
+  {
+   "t": 886,
+   "afterMyr": 120,
+   "frontKm": 736,
+   "shorteningKm": 997,
+   "maxIndentKm": 105,
+   "gapMkm2": 0.62,
+   "why": "overdue"
+  },
+  {
+   "t": 912,
+   "afterMyr": 79,
+   "frontKm": 4729,
+   "shorteningKm": 2148,
+   "maxIndentKm": 525,
+   "gapMkm2": 1.47,
+   "why": "shortening"
+  },
+  {
+   "t": 934,
+   "afterMyr": 55,
+   "frontKm": 3047,
+   "shorteningKm": 766,
+   "maxIndentKm": 946,
+   "gapMkm2": 1.72,
+   "why": "shortening"
+  },
+  {
+   "t": 1012,
+   "afterMyr": 108,
+   "frontKm": 4203,
+   "shorteningKm": 532,
+   "maxIndentKm": 315,
+   "gapMkm2": 1.08,
+   "why": "stalled"
+  },
+  {
+   "t": 1014,
+   "afterMyr": 79,
+   "frontKm": 946,
+   "shorteningKm": 913,
+   "maxIndentKm": 525,
+   "gapMkm2": 3.99,
+   "why": "stalled"
+  },
+  {
+   "t": 1041,
+   "afterMyr": 26,
+   "frontKm": 8827,
+   "shorteningKm": 45,
+   "maxIndentKm": 841,
+   "gapMkm2": 1.59,
+   "why": "stalled"
+  }
+ ],
+ "feed": {
+  "createdMkm2PerMyr": 4.51,
+  "consumedMkm2PerMyr": 4.42,
+  "platesWithTrenchNoRidge": []
+ },
+ "next": [
+  {
+   "pair": "C1|C2",
+   "nowKm": 4586,
+   "meetsInMyr": null,
+   "at": null,
+   "minKm": 3013,
+   "minAt": 150,
+   "at150Km": 3013
+  },
+  {
+   "pair": "C1|C3",
+   "nowKm": 4761,
+   "meetsInMyr": null,
+   "at": null,
+   "minKm": 4761,
+   "minAt": 0,
+   "at150Km": 5542
+  },
+  {
+   "pair": "C1|C4",
+   "nowKm": 2183,
+   "meetsInMyr": null,
+   "at": null,
+   "minKm": 2183,
+   "minAt": 0,
+   "at150Km": 2183
+  },
+  {
+   "pair": "C2|C3",
+   "nowKm": 829,
+   "meetsInMyr": 45,
+   "at": [
+    51.3,
+    -39.4
+   ],
+   "minKm": 5,
+   "minAt": 150,
+   "at150Km": 5
+  },
+  {
+   "pair": "C2|C4",
+   "nowKm": 8950,
+   "meetsInMyr": null,
+   "at": null,
+   "minKm": 8025,
+   "minAt": 150,
+   "at150Km": 8025
+  },
+  {
+   "pair": "C3|C4",
+   "nowKm": 4171,
+   "meetsInMyr": null,
+   "at": null,
+   "minKm": 4171,
+   "minAt": 0,
+   "at150Km": 4203
+  }
+ ]
+}
