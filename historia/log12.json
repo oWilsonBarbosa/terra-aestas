@@ -1,0 +1,469 @@
+{
+ "seed": "9001",
+ "now": {
+  "coasts": {
+   "trenchCoastLeadingPct": 41,
+   "per": [
+    {
+     "mass": 1,
+     "areaMkm2": 43.7,
+     "trenchCoastLeadingPct": 46,
+     "leadingWithTrenchPct": 94
+    },
+    {
+     "mass": 2,
+     "areaMkm2": 33.9,
+     "trenchCoastLeadingPct": 36,
+     "leadingWithTrenchPct": 64
+    },
+    {
+     "mass": 3,
+     "areaMkm2": 25.4,
+     "trenchCoastLeadingPct": 36,
+     "leadingWithTrenchPct": 74
+    },
+    {
+     "mass": 4,
+     "areaMkm2": 11.5,
+     "trenchCoastLeadingPct": 40,
+     "leadingWithTrenchPct": 94
+    }
+   ]
+  },
+  "arcs": {
+   "arcMkm2": 43.2,
+   "medianKmToTrench": 100,
+   "bands": {
+    "under100": 40,
+    "from100to300": 37,
+    "over300": 23
+   },
+   "openSea": {
+    "arcMkm2": 39.6,
+    "medianKmToTrench": 100,
+    "bands": {
+     "under100": 41,
+     "from100to300": 35,
+     "over300": 24
+    }
+   },
+   "ageMyr": {
+    "median": 253,
+    "under50": 16,
+    "from50to150": 22,
+    "over150": 62
+   }
+  }
+ },
+ "early": {
+  "10": {
+   "coasts": {
+    "trenchCoastLeadingPct": 71,
+    "per": [
+     {
+      "mass": 1,
+      "areaMkm2": 47,
+      "trenchCoastLeadingPct": 70,
+      "leadingWithTrenchPct": 66
+     },
+     {
+      "mass": 2,
+      "areaMkm2": 17.9,
+      "trenchCoastLeadingPct": 71,
+      "leadingWithTrenchPct": 65
+     }
+    ]
+   },
+   "arcs": {
+    "arcMkm2": 0.2,
+    "medianKmToTrench": 300,
+    "bands": {
+     "under100": 21,
+     "from100to300": 29,
+     "over300": 50
+    },
+    "openSea": {
+     "arcMkm2": 0.1,
+     "medianKmToTrench": 300,
+     "bands": {
+      "under100": 0,
+      "from100to300": 50,
+      "over300": 50
+     }
+    },
+    "ageMyr": {
+     "median": 2,
+     "under50": 100,
+     "from50to150": 0,
+     "over150": 0
+    }
+   }
+  },
+  "30": {
+   "coasts": {
+    "trenchCoastLeadingPct": 73,
+    "per": [
+     {
+      "mass": 1,
+      "areaMkm2": 47.8,
+      "trenchCoastLeadingPct": 74,
+      "leadingWithTrenchPct": 65
+     },
+     {
+      "mass": 2,
+      "areaMkm2": 18,
+      "trenchCoastLeadingPct": 71,
+      "leadingWithTrenchPct": 60
+     }
+    ]
+   },
+   "arcs": {
+    "arcMkm2": 0.4,
+    "medianKmToTrench": 100,
+    "bands": {
+     "under100": 29,
+     "from100to300": 45,
+     "over300": 26
+    },
+    "openSea": {
+     "arcMkm2": 0.2,
+     "medianKmToTrench": 100,
+     "bands": {
+      "under100": 35,
+      "from100to300": 47,
+      "over300": 18
+     }
+    },
+    "ageMyr": {
+     "median": 6,
+     "under50": 100,
+     "from50to150": 0,
+     "over150": 0
+    }
+   }
+  },
+  "50": {
+   "coasts": {
+    "trenchCoastLeadingPct": 73,
+    "per": [
+     {
+      "mass": 1,
+      "areaMkm2": 48.5,
+      "trenchCoastLeadingPct": 70,
+      "leadingWithTrenchPct": 56
+     },
+     {
+      "mass": 2,
+      "areaMkm2": 18,
+      "trenchCoastLeadingPct": 81,
+      "leadingWithTrenchPct": 62
+     }
+    ]
+   },
+   "arcs": {
+    "arcMkm2": 1,
+    "medianKmToTrench": 100,
+    "bands": {
+     "under100": 25,
+     "from100to300": 60,
+     "over300": 15
+    },
+    "openSea": {
+     "arcMkm2": 0.6,
+     "medianKmToTrench": 100,
+     "bands": {
+      "under100": 37,
+      "from100to300": 53,
+      "over300": 10
+     }
+    },
+    "ageMyr": {
+     "median": 10,
+     "under50": 100,
+     "from50to150": 0,
+     "over150": 0
+    }
+   }
+  },
+  "70": {
+   "coasts": {
+    "trenchCoastLeadingPct": 70,
+    "per": [
+     {
+      "mass": 1,
+      "areaMkm2": 28.9,
+      "trenchCoastLeadingPct": 64,
+      "leadingWithTrenchPct": 43
+     },
+     {
+      "mass": 2,
+      "areaMkm2": 19.7,
+      "trenchCoastLeadingPct": 67,
+      "leadingWithTrenchPct": 23
+     },
+     {
+      "mass": 3,
+      "areaMkm2": 18,
+      "trenchCoastLeadingPct": 77,
+      "leadingWithTrenchPct": 67
+     }
+    ]
+   },
+   "arcs": {
+    "arcMkm2": 1.9,
+    "medianKmToTrench": 100,
+    "bands": {
+     "under100": 44,
+     "from100to300": 47,
+     "over300": 9
+    },
+    "openSea": {
+     "arcMkm2": 1.3,
+     "medianKmToTrench": 100,
+     "bands": {
+      "under100": 46,
+      "from100to300": 48,
+      "over300": 6
+     }
+    },
+    "ageMyr": {
+     "median": 14,
+     "under50": 95,
+     "from50to150": 5,
+     "over150": 0
+    }
+   }
+  },
+  "100": {
+   "coasts": {
+    "trenchCoastLeadingPct": 70,
+    "per": [
+     {
+      "mass": 1,
+      "areaMkm2": 29.4,
+      "trenchCoastLeadingPct": 70,
+      "leadingWithTrenchPct": 48
+     },
+     {
+      "mass": 2,
+      "areaMkm2": 19.9,
+      "trenchCoastLeadingPct": 63,
+      "leadingWithTrenchPct": 33
+     },
+     {
+      "mass": 3,
+      "areaMkm2": 18.2,
+      "trenchCoastLeadingPct": 74,
+      "leadingWithTrenchPct": 62
+     }
+    ]
+   },
+   "arcs": {
+    "arcMkm2": 4.6,
+    "medianKmToTrench": 100,
+    "bands": {
+     "under100": 41,
+     "from100to300": 49,
+     "over300": 9
+    },
+    "openSea": {
+     "arcMkm2": 3.1,
+     "medianKmToTrench": 100,
+     "bands": {
+      "under100": 43,
+      "from100to300": 51,
+      "over300": 6
+     }
+    },
+    "ageMyr": {
+     "median": 28,
+     "under50": 84,
+     "from50to150": 16,
+     "over150": 0
+    }
+   }
+  }
+ },
+ "afterBreak": {
+  "firstRift": 2,
+  "firstSubductionInit": 198,
+  "firstBackarc": 178,
+  "firstArcCollapse": 60,
+  "firstDock": 48,
+  "firstArcScrape": 329,
+  "subductionInitsFirst100": []
+ },
+ "growth": {
+  "start": [
+   0,
+   12.8,
+   0
+  ],
+  "end": [
+   1200,
+   22.5,
+   8.5
+  ],
+  "dockMkm2": 226.4,
+  "docks": 246,
+  "arcScrapeMkm2": 4.2,
+  "arcCollapseMkm2": 38.6,
+  "isleMergeMkm2": 2.1,
+  "fragmentMkm2": 60.2
+ },
+ "rifts": [
+  {
+   "t": 2,
+   "cause": "tension",
+   "lengthKm": 2791,
+   "weakPct": 26,
+   "failedArmKm": 3276,
+   "fresh": 2
+  },
+  {
+   "t": 46,
+   "cause": "tension",
+   "lengthKm": 6310,
+   "weakPct": 25,
+   "failedArmKm": 3034,
+   "fresh": 3
+  },
+  {
+   "t": 142,
+   "cause": "tension",
+   "lengthKm": 6795,
+   "weakPct": 39,
+   "failedArmKm": 2548,
+   "fresh": 6
+  },
+  {
+   "t": 153,
+   "cause": "overdue",
+   "lengthKm": 2427,
+   "weakPct": 0,
+   "failedArmKm": 2184,
+   "fresh": 8
+  },
+  {
+   "t": 186,
+   "cause": "overdue",
+   "lengthKm": 4732,
+   "weakPct": 36,
+   "failedArmKm": 2912,
+   "fresh": 12
+  },
+  {
+   "t": 265,
+   "cause": "tension",
+   "lengthKm": 3762,
+   "weakPct": 87,
+   "failedArmKm": 3155,
+   "fresh": 19
+  },
+  {
+   "t": 301,
+   "cause": "overdue",
+   "lengthKm": 4368,
+   "weakPct": 50,
+   "failedArmKm": 2063,
+   "fresh": 23
+  },
+  {
+   "t": 347,
+   "cause": "tension",
+   "lengthKm": 3640,
+   "weakPct": 43,
+   "failedArmKm": 2427,
+   "fresh": 26
+  },
+  {
+   "t": 492,
+   "cause": "tension",
+   "lengthKm": 5824,
+   "weakPct": 40,
+   "failedArmKm": 2427,
+   "fresh": 37
+  },
+  {
+   "t": 606,
+   "cause": "tension",
+   "lengthKm": 2670,
+   "weakPct": 55,
+   "failedArmKm": 3276,
+   "fresh": 44
+  },
+  {
+   "t": 642,
+   "cause": "tension",
+   "lengthKm": 1699,
+   "weakPct": 100,
+   "failedArmKm": 2427,
+   "fresh": 50
+  },
+  {
+   "t": 707,
+   "cause": "tension",
+   "lengthKm": 6674,
+   "weakPct": 55,
+   "failedArmKm": 2670,
+   "fresh": 52
+  },
+  {
+   "t": 762,
+   "cause": "tension",
+   "lengthKm": 3155,
+   "weakPct": 77,
+   "failedArmKm": 2791,
+   "fresh": 55
+  },
+  {
+   "t": 861,
+   "cause": "tension",
+   "lengthKm": 3519,
+   "weakPct": 83,
+   "failedArmKm": 2427,
+   "fresh": 65
+  },
+  {
+   "t": 903,
+   "cause": "overdue",
+   "lengthKm": 2063,
+   "weakPct": 94,
+   "failedArmKm": 2306,
+   "fresh": 70
+  },
+  {
+   "t": 981,
+   "cause": "tension",
+   "lengthKm": 8373,
+   "weakPct": 58,
+   "failedArmKm": 3155,
+   "fresh": 79
+  },
+  {
+   "t": 1091,
+   "cause": "tension",
+   "lengthKm": 9343,
+   "weakPct": 90,
+   "failedArmKm": 3034,
+   "fresh": 88
+  },
+  {
+   "t": 1115,
+   "cause": "overdue",
+   "lengthKm": 4126,
+   "weakPct": 94,
+   "failedArmKm": 1213,
+   "fresh": 89
+  },
+  {
+   "t": 1125,
+   "cause": "tension",
+   "lengthKm": 9586,
+   "weakPct": 90,
+   "failedArmKm": 2912,
+   "fresh": 90
+  }
+ ],
+ "riftsWeakMedianPct": 55
+}
