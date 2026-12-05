@@ -1,0 +1,788 @@
+{
+ "seed": "9001",
+ "endMyr": 1200,
+ "plates": {
+  "count": 10,
+  "continental": 4,
+  "contSpeed": [
+   2.94,
+   3.07,
+   4.64,
+   1.34
+  ],
+  "oceanSpeed": [
+   7.44,
+   4.78,
+   8.08,
+   1.17,
+   8.52,
+   0
+  ],
+  "list": [
+   {
+    "id": 90,
+    "areaMkm2": 170.8,
+    "landShare": 0.47,
+    "speedCmYr": 2.94,
+    "bearing": 72,
+    "centre": [
+     -49.9,
+     70.1
+    ],
+    "toward": "L"
+   },
+   {
+    "id": 89,
+    "areaMkm2": 112.3,
+    "landShare": 0.21,
+    "speedCmYr": 3.07,
+    "bearing": 192,
+    "centre": [
+     65.1,
+     -169.2
+    ],
+    "toward": "S"
+   },
+   {
+    "id": 88,
+    "areaMkm2": 75,
+    "landShare": 0.35,
+    "speedCmYr": 4.64,
+    "bearing": 17,
+    "centre": [
+     5.5,
+     -20.5
+    ],
+    "toward": "N"
+   },
+   {
+    "id": 79,
+    "areaMkm2": 49.2,
+    "landShare": 0.49,
+    "speedCmYr": 1.34,
+    "bearing": 312,
+    "centre": [
+     13.1,
+     -94.4
+    ],
+    "toward": "NO"
+   },
+   {
+    "id": 82,
+    "areaMkm2": 27.1,
+    "landShare": 0.12,
+    "speedCmYr": 7.44,
+    "bearing": 54,
+    "centre": [
+     -1.8,
+     169.7
+    ],
+    "toward": "NE"
+   },
+   {
+    "id": 86,
+    "areaMkm2": 21.4,
+    "landShare": 0.01,
+    "speedCmYr": 4.78,
+    "bearing": 295,
+    "centre": [
+     -23,
+     -148.8
+    ],
+    "toward": "NO"
+   },
+   {
+    "id": 91,
+    "areaMkm2": 19.2,
+    "landShare": 0,
+    "speedCmYr": 8.08,
+    "bearing": 241,
+    "centre": [
+     28.6,
+     81.9
+    ],
+    "toward": "SO"
+   },
+   {
+    "id": 92,
+    "areaMkm2": 10,
+    "landShare": 0.01,
+    "speedCmYr": 1.17,
+    "bearing": 139,
+    "centre": [
+     -71,
+     157.1
+    ],
+    "toward": "SE"
+   },
+   {
+    "id": 87,
+    "areaMkm2": 7.2,
+    "landShare": 0.01,
+    "speedCmYr": 8.52,
+    "bearing": 159,
+    "centre": [
+     -37.7,
+     -85.8
+    ],
+    "toward": "S"
+   },
+   {
+    "id": 1,
+    "areaMkm2": 2.1,
+    "landShare": 0,
+    "speedCmYr": 0,
+    "bearing": 0,
+    "centre": [
+     0.1,
+     76.6
+    ],
+    "toward": "N"
+   }
+  ]
+ },
+ "crust": {
+  "continentPct": 64.5,
+  "cratonPct": 8.2,
+  "arcPct": 27.3,
+  "seafloorMedianMyr": 45,
+  "seafloorOldestMyr": 1350,
+  "seafloorOver200Pct": 7.5,
+  "seafloorP99Myr": 1201
+ },
+ "boundaryCells": {
+  "oceanUnderContinent": 252,
+  "oceanUnderOcean": 445,
+  "collision": 201,
+  "ridgeOceanic": 1449,
+  "riftContinental": 27,
+  "transformSea": 876,
+  "transformCoast": 166
+ },
+ "activeRiftLandMkm2": 3.67,
+ "belts": {
+  "HIMALAYAN": {
+   "landPct": 30.9,
+   "activePct": 9.3,
+   "medianAgeMyr": 159,
+   "activeBelts": 4,
+   "activeWidthKm": [
+    66,
+    77,
+    166,
+    274
+   ]
+  },
+  "RIFT": {
+   "landPct": 15.9,
+   "activePct": 3.2,
+   "medianAgeMyr": 75,
+   "activeBelts": 2,
+   "activeWidthKm": [
+    102,
+    289
+   ]
+  },
+  "ARC": {
+   "landPct": 3.4,
+   "activePct": 0.8,
+   "medianAgeMyr": 122,
+   "activeBelts": 3,
+   "activeWidthKm": [
+    82,
+    127,
+    127
+   ]
+  },
+  "ANDEAN": {
+   "landPct": 31.6,
+   "activePct": 10.4,
+   "medianAgeMyr": 40,
+   "activeBelts": 9,
+   "activeWidthKm": [
+    96,
+    105,
+    110,
+    131,
+    185,
+    199,
+    210,
+    215,
+    267
+   ]
+  },
+  "TRANSPRESSION": {
+   "landPct": 1,
+   "activePct": 0.3,
+   "medianAgeMyr": 61,
+   "activeBelts": 2,
+   "activeWidthKm": [
+    70,
+    73
+   ]
+  },
+  "URAL": {
+   "landPct": 4,
+   "activePct": 2.7,
+   "medianAgeMyr": 2,
+   "activeBelts": 8,
+   "activeWidthKm": [
+    92,
+    99,
+    118,
+    120,
+    138,
+    145,
+    148,
+    157
+   ]
+  },
+  "LARAMIDE": {
+   "landPct": 4.4,
+   "activePct": 2.4,
+   "medianAgeMyr": 10,
+   "activeBelts": 2,
+   "activeWidthKm": [
+    139,
+    301
+   ]
+  },
+  "INTRAPLATE": {
+   "landPct": 4.9,
+   "activePct": 0.3,
+   "medianAgeMyr": 48,
+   "activeBelts": 2,
+   "activeWidthKm": [
+    85,
+    114
+   ]
+  }
+ },
+ "oldRootsPct": 25.4,
+ "cycle": {
+  "supers": [
+   {
+    "t": 0,
+    "share": 0.94,
+    "areaMkm2": 61,
+    "centre": [
+     5.9,
+     58.5
+    ],
+    "up": [
+     0.5515789894013187,
+     0.8305823484185649,
+     0.0767696616282855
+    ],
+    "periodMyr": 692
+   },
+   {
+    "t": 990,
+    "share": 0.74,
+    "areaMkm2": 79,
+    "centre": [
+     -20.8,
+     -48.2
+    ],
+    "up": [
+     0.6823278649226616,
+     -0.6491387487922896,
+     -0.33622547429732796
+    ],
+    "periodMyr": 604
+   }
+  ],
+  "dispersals": [
+   90,
+   1130
+  ],
+  "gapMyr": 990,
+  "centreAngle": 108,
+  "upwellingAngle": 101,
+  "presentToS2": null
+ },
+ "breakups": [
+  {
+   "from": 0,
+   "to": 90,
+   "rifts": [
+    {
+     "t": 2,
+     "cause": "tension",
+     "plume": -1,
+     "lengthKm": 2791,
+     "failedArmKm": 3276,
+     "weakKm": 728
+    },
+    {
+     "t": 46,
+     "cause": "tension",
+     "plume": -1,
+     "lengthKm": 6310,
+     "failedArmKm": 3034,
+     "weakKm": 1577
+    }
+   ],
+   "lipsOnLand": 3
+  },
+  {
+   "from": 990,
+   "to": 1130,
+   "rifts": [
+    {
+     "t": 1091,
+     "cause": "tension",
+     "plume": -1,
+     "lengthKm": 9343,
+     "failedArmKm": 3034,
+     "weakKm": 8373
+    },
+    {
+     "t": 1115,
+     "cause": "overdue",
+     "plume": -1,
+     "lengthKm": 4126,
+     "failedArmKm": 1213,
+     "weakKm": 3883
+    },
+    {
+     "t": 1125,
+     "cause": "tension",
+     "plume": -1,
+     "lengthKm": 9586,
+     "failedArmKm": 2912,
+     "weakKm": 8615
+    }
+   ],
+   "lipsOnLand": 3
+  }
+ ],
+ "lipsTotal": 54,
+ "lipsOnLand": 14,
+ "continents": [
+  {
+   "rank": 1,
+   "areaMkm2": 43.7,
+   "centre": [
+    -81.6,
+    37.8
+   ],
+   "plate": 90,
+   "plateSpeedCmYr": 2.94,
+   "toward": "L",
+   "coastActivePct": 78,
+   "leadingActivePct": 94,
+   "trailingPassivePct": 31,
+   "failedRifts": [
+    {
+     "centre": [
+      -55.5,
+      135.4
+     ],
+     "cells": 16,
+     "drainNearMkm2": 0.6
+    },
+    {
+     "centre": [
+      -60,
+      16.6
+     ],
+     "cells": 16,
+     "drainNearMkm2": 0.21
+    },
+    {
+     "centre": [
+      -65.3,
+      -11.4
+     ],
+     "cells": 10,
+     "drainNearMkm2": 0.13
+    },
+    {
+     "centre": [
+      -52.9,
+      -95
+     ],
+     "cells": 7,
+     "drainNearMkm2": 0.12
+    },
+    {
+     "centre": [
+      -49.8,
+      60
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.08
+    },
+    {
+     "centre": [
+      -41.6,
+      8.7
+     ],
+     "cells": 3,
+     "drainNearMkm2": 1.74
+    },
+    {
+     "centre": [
+      -50.8,
+      129.7
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.19
+    },
+    {
+     "centre": [
+      -66.5,
+      -136.6
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.06
+    },
+    {
+     "centre": [
+      -71.5,
+      1
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.72
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "areaMkm2": 33.9,
+   "centre": [
+    29.5,
+    -98.4
+   ],
+   "plate": 79,
+   "plateSpeedCmYr": 1.34,
+   "toward": "NO",
+   "coastActivePct": 67,
+   "leadingActivePct": 64,
+   "trailingPassivePct": 23,
+   "failedRifts": [
+    {
+     "centre": [
+      28.1,
+      -79.6
+     ],
+     "cells": 19,
+     "drainNearMkm2": 1.07
+    },
+    {
+     "centre": [
+      11.4,
+      -98.8
+     ],
+     "cells": 8,
+     "drainNearMkm2": 0.47
+    },
+    {
+     "centre": [
+      0.5,
+      -109
+     ],
+     "cells": 8,
+     "drainNearMkm2": 0.19
+    },
+    {
+     "centre": [
+      50.2,
+      -88.5
+     ],
+     "cells": 6,
+     "drainNearMkm2": 0.09
+    },
+    {
+     "centre": [
+      43.6,
+      -62.2
+     ],
+     "cells": 5,
+     "drainNearMkm2": 0.08
+    },
+    {
+     "centre": [
+      51,
+      -97.6
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.22
+    },
+    {
+     "centre": [
+      46.3,
+      -84.4
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.2
+    },
+    {
+     "centre": [
+      44.8,
+      -48.6
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.3
+    },
+    {
+     "centre": [
+      31.7,
+      -114.7
+     ],
+     "cells": 4,
+     "drainNearMkm2": 1.15
+    },
+    {
+     "centre": [
+      29.6,
+      -72.7
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.07
+    },
+    {
+     "centre": [
+      28.9,
+      -68.5
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.1
+    },
+    {
+     "centre": [
+      7.7,
+      -109.3
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.69
+    },
+    {
+     "centre": [
+      53.4,
+      -50.9
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.06
+    },
+    {
+     "centre": [
+      51.3,
+      -54.1
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.14
+    },
+    {
+     "centre": [
+      45.2,
+      -76.5
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.2
+    },
+    {
+     "centre": [
+      22.5,
+      -116.5
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.05
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "areaMkm2": 25.4,
+   "centre": [
+    19.1,
+    -23
+   ],
+   "plate": 88,
+   "plateSpeedCmYr": 4.64,
+   "toward": "N",
+   "coastActivePct": 69,
+   "leadingActivePct": 74,
+   "trailingPassivePct": 29,
+   "failedRifts": [
+    {
+     "centre": [
+      32.3,
+      8.2
+     ],
+     "cells": 17,
+     "drainNearMkm2": 0.76
+    },
+    {
+     "centre": [
+      2.1,
+      -17.2
+     ],
+     "cells": 12,
+     "drainNearMkm2": 0.88
+    },
+    {
+     "centre": [
+      15.2,
+      -31.5
+     ],
+     "cells": 11,
+     "drainNearMkm2": 1.25
+    },
+    {
+     "centre": [
+      -4.9,
+      -44
+     ],
+     "cells": 11,
+     "drainNearMkm2": 1.52
+    },
+    {
+     "centre": [
+      7,
+      -30
+     ],
+     "cells": 10,
+     "drainNearMkm2": 2.04
+    },
+    {
+     "centre": [
+      44.9,
+      -1.1
+     ],
+     "cells": 9,
+     "drainNearMkm2": 0.57
+    },
+    {
+     "centre": [
+      34.8,
+      -17.6
+     ],
+     "cells": 8,
+     "drainNearMkm2": 1.85
+    },
+    {
+     "centre": [
+      43.5,
+      -12
+     ],
+     "cells": 7,
+     "drainNearMkm2": 0.94
+    },
+    {
+     "centre": [
+      39,
+      8.7
+     ],
+     "cells": 6,
+     "drainNearMkm2": 0.17
+    },
+    {
+     "centre": [
+      13.4,
+      -11.2
+     ],
+     "cells": 6,
+     "drainNearMkm2": 0.15
+    },
+    {
+     "centre": [
+      12.1,
+      -14
+     ],
+     "cells": 6,
+     "drainNearMkm2": 0.14
+    },
+    {
+     "centre": [
+      13.2,
+      -19.1
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.41
+    },
+    {
+     "centre": [
+      -8.2,
+      -41.8
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.99
+    },
+    {
+     "centre": [
+      41.3,
+      -21.3
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.21
+    },
+    {
+     "centre": [
+      16.8,
+      -34.9
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.32
+    },
+    {
+     "centre": [
+      3.5,
+      -30
+     ],
+     "cells": 3,
+     "drainNearMkm2": 1.87
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "areaMkm2": 11.5,
+   "centre": [
+    -6.8,
+    72.6
+   ],
+   "plate": 90,
+   "plateSpeedCmYr": 2.94,
+   "toward": "L",
+   "coastActivePct": 75,
+   "leadingActivePct": 94,
+   "trailingPassivePct": 33,
+   "failedRifts": [
+    {
+     "centre": [
+      -15.9,
+      73.4
+     ],
+     "cells": 5,
+     "drainNearMkm2": 3.66
+    },
+    {
+     "centre": [
+      -11.7,
+      56.9
+     ],
+     "cells": 4,
+     "drainNearMkm2": 0.06
+    },
+    {
+     "centre": [
+      -19.2,
+      72.6
+     ],
+     "cells": 4,
+     "drainNearMkm2": 3.68
+    },
+    {
+     "centre": [
+      -12.3,
+      80.4
+     ],
+     "cells": 3,
+     "drainNearMkm2": 0.18
+    }
+   ]
+  }
+ ]
+}
