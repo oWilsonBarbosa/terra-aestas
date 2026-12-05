@@ -80,6 +80,8 @@ node --max-old-space-size=12000 terra-aestas/tools/make-planet.mjs planet_height
 Leva uns 5 minutos e 6 GB de memória. O resultado é o mesmo em qualquer máquina: a história é determinística a partir da
 semente.
 
+Os desvios do gerador em relação ao Worldbuilder's Log estão em [CANONE-DESVIOS.md](CANONE-DESVIOS.md).
+
 Os scripts de avaliação (`tools/avaliacao/`) procuram o Orogen em `../planet_heightmap_generation` ou na variável `OROGEN`.
 `deep.mjs` com `SEA` diferente de 0 precisa de `orogen-mar-mais-alto.patch` (uma linha em `synthesize.js` que sobe o mar
 antes de os rios escavarem); a 9001 não usa isso.
