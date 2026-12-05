@@ -1,0 +1,12 @@
+diff --git a/v2/js/terrain/synthesize.js b/v2/js/terrain/synthesize.js
+index c3a046c..1bc4f5a 100644
+--- a/v2/js/terrain/synthesize.js
++++ b/v2/js/terrain/synthesize.js
+@@ -60,6 +60,7 @@ export function synthesizeTerrain(frame, simMesh, tMesh, opts = {}) {
+     surfaceRange(plan, cfg, seed, tMesh.edgeKm, tMesh.xyz, S.cells, S.weights, 0, n, heightKm, parts, carveIn);
+     ms.surface = clock() - t0;
+     const out = { heightKm, parts, rec: plan.rec, sampler: S, ms, kernels: plan.Ks[0].count + plan.Ks[1].count, volcanoes: plan.V.count };
++    if (opts.seaKm) for (let i = 0; i < n; i++) heightKm[i] -= opts.seaKm;   // (local: a higher sea, before the rivers carve)
+     if (!opts.carve) return out;
+     t0 = clock();
+     const C = carveTerrain(carveLadder(simMesh, tMesh, terrainMesh), { ...carveIn, z: heightKm }, carveSettings(cfg), settleFields(frame, simMesh, tMesh, cfg, seed));
