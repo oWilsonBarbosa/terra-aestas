@@ -1,0 +1,430 @@
+{
+ "seed": "9001",
+ "cratons": [
+  {
+   "k": 0,
+   "centre": [
+    0.8,
+    75.5
+   ],
+   "inS1": true,
+   "lengthKm": 2165,
+   "widthKm": 1296,
+   "areaMkm2": 2.81
+  },
+  {
+   "k": 1,
+   "centre": [
+    -33.7,
+    64.9
+   ],
+   "inS1": true,
+   "lengthKm": 1932,
+   "widthKm": 1003,
+   "areaMkm2": 1.94
+  },
+  {
+   "k": 2,
+   "centre": [
+    39.3,
+    39.7
+   ],
+   "inS1": true,
+   "lengthKm": 2053,
+   "widthKm": 782,
+   "areaMkm2": 1.61
+  },
+  {
+   "k": 3,
+   "centre": [
+    -14.2,
+    47.1
+   ],
+   "inS1": true,
+   "lengthKm": 1553,
+   "widthKm": 879,
+   "areaMkm2": 1.36
+  },
+  {
+   "k": 4,
+   "centre": [
+    26.1,
+    29.8
+   ],
+   "inS1": true,
+   "lengthKm": 1398,
+   "widthKm": 748,
+   "areaMkm2": 1.05
+  },
+  {
+   "k": 5,
+   "centre": [
+    24,
+    88.5
+   ],
+   "inS1": true,
+   "lengthKm": 1680,
+   "widthKm": 600,
+   "areaMkm2": 1.01
+  },
+  {
+   "k": 6,
+   "centre": [
+    -32.6,
+    35.5
+   ],
+   "inS1": true,
+   "lengthKm": 1420,
+   "widthKm": 557,
+   "areaMkm2": 0.79
+  },
+  {
+   "k": 7,
+   "centre": [
+    4.9,
+    98.9
+   ],
+   "inS1": true,
+   "lengthKm": 1439,
+   "widthKm": 523,
+   "areaMkm2": 0.75
+  },
+  {
+   "k": 8,
+   "centre": [
+    -9.5,
+    96.3
+   ],
+   "inS1": true,
+   "lengthKm": 1263,
+   "widthKm": 525,
+   "areaMkm2": 0.66
+  },
+  {
+   "k": 9,
+   "centre": [
+    18.7,
+    62.9
+   ],
+   "inS1": true,
+   "lengthKm": 1058,
+   "widthKm": 494,
+   "areaMkm2": 0.52
+  },
+  {
+   "k": 10,
+   "centre": [
+    2.1,
+    43.7
+   ],
+   "inS1": true,
+   "lengthKm": 861,
+   "widthKm": 563,
+   "areaMkm2": 0.48
+  },
+  {
+   "k": 11,
+   "centre": [
+    41.6,
+    67.7
+   ],
+   "inS1": true,
+   "lengthKm": 738,
+   "widthKm": 415,
+   "areaMkm2": 0.31
+  },
+  {
+   "k": 12,
+   "centre": [
+    -10.3,
+    28.6
+   ],
+   "inS1": true,
+   "lengthKm": 727,
+   "widthKm": 403,
+   "areaMkm2": 0.29
+  },
+  {
+   "k": 13,
+   "centre": [
+    54.4,
+    63.9
+   ],
+   "inS1": true,
+   "lengthKm": 623,
+   "widthKm": 328,
+   "areaMkm2": 0.2
+  }
+ ],
+ "cratonCount": 14,
+ "s1": {
+  "areaMkm2": 65.1,
+  "surfacePct": 12.8,
+  "cratonPct": 21.2,
+  "centre": [
+   5.9,
+   58.5
+  ],
+  "lengthKm": 11791,
+  "widthKm": 5521,
+  "plates": 1,
+  "otherLandMkm2": 0
+ },
+ "breaks": [
+  {
+   "t": 10,
+   "riftCells": 0,
+   "riftSegments": 0,
+   "riftKm": 0,
+   "minKmToCraton": null,
+   "onCraton": 0,
+   "failedArms": 5,
+   "failedArmKm": [
+    1075,
+    587,
+    515,
+    297,
+    210
+   ],
+   "failedOnCraton": 0
+  },
+  {
+   "t": 20,
+   "riftCells": 0,
+   "riftSegments": 0,
+   "riftKm": 0,
+   "minKmToCraton": null,
+   "onCraton": 0,
+   "failedArms": 4,
+   "failedArmKm": [
+    964,
+    797,
+    404,
+    270
+   ],
+   "failedOnCraton": 0
+  },
+  {
+   "t": 50,
+   "riftCells": 42,
+   "riftSegments": 7,
+   "riftKm": 4203,
+   "minKmToCraton": 0,
+   "onCraton": 2,
+   "failedArms": 9,
+   "failedArmKm": [
+    925,
+    597,
+    476,
+    465,
+    392,
+    351,
+    339,
+    306,
+    240
+   ],
+   "failedOnCraton": 0
+  }
+ ],
+ "firstRifts": [
+  {
+   "t": 2,
+   "cause": "tension",
+   "lengthKm": 2791,
+   "failedArmKm": 3276,
+   "weakKm": 728
+  },
+  {
+   "t": 46,
+   "cause": "tension",
+   "lengthKm": 6310,
+   "failedArmKm": 3034,
+   "weakKm": 1577
+  }
+ ],
+ "plumesAtStart": [],
+ "lipsEarly": [
+  {
+   "t": 16,
+   "onLand": false,
+   "areaMkm2": 2.09
+  },
+  {
+   "t": 20,
+   "onLand": true,
+   "areaMkm2": 0.23
+  },
+  {
+   "t": 46,
+   "onLand": false,
+   "areaMkm2": 0.43
+  },
+  {
+   "t": 60,
+   "onLand": false,
+   "areaMkm2": 0.87
+  },
+  {
+   "t": 68,
+   "onLand": true,
+   "areaMkm2": 0.47
+  },
+  {
+   "t": 78,
+   "onLand": false,
+   "areaMkm2": 0.43
+  },
+  {
+   "t": 84,
+   "onLand": false,
+   "areaMkm2": 0.54
+  },
+  {
+   "t": 90,
+   "onLand": true,
+   "areaMkm2": 0.38
+  }
+ ],
+ "recap": {
+  "plumesNow": [
+   {
+    "name": "Geige",
+    "at": [
+     -19.5,
+     -90.3
+    ],
+    "kmToRidge": 531
+   },
+   {
+    "name": "Masheikeith",
+    "at": [
+     -13.3,
+     49.1
+    ],
+    "kmToRidge": 1036
+   },
+   {
+    "name": "Rushularn",
+    "at": [
+     20.1,
+     -36
+    ],
+    "kmToRidge": 1296
+   },
+   {
+    "name": "Hadaim",
+    "at": [
+     -7.1,
+     -8.2
+    ],
+    "kmToRidge": 1317
+   },
+   {
+    "name": "Thausubein",
+    "at": [
+     3.1,
+     7
+    ],
+    "kmToRidge": 1511
+   },
+   {
+    "name": "Besa",
+    "at": [
+     8.9,
+     -45.6
+    ],
+    "kmToRidge": 1513
+   },
+   {
+    "name": "Zuthan",
+    "at": [
+     -39,
+     54.9
+    ],
+    "kmToRidge": 1868
+   }
+  ],
+  "ringedByRidges": []
+ },
+ "cratonsToday": {
+  "count": 14,
+  "perContinent": {
+   "C2": 3,
+   "C3": 5,
+   "C4": 1,
+   "C1": 5
+  },
+  "sizes": [
+   [
+    2026,
+    1391,
+    2.82
+   ],
+   [
+    2288,
+    691,
+    1.58
+   ],
+   [
+    2064,
+    741,
+    1.53
+   ],
+   [
+    1708,
+    620,
+    1.06
+   ],
+   [
+    1451,
+    659,
+    0.96
+   ],
+   [
+    1387,
+    680,
+    0.94
+   ],
+   [
+    1636,
+    499,
+    0.82
+   ],
+   [
+    1430,
+    526,
+    0.75
+   ],
+   [
+    1368,
+    447,
+    0.61
+   ],
+   [
+    949,
+    524,
+    0.5
+   ],
+   [
+    956,
+    427,
+    0.41
+   ],
+   [
+    818,
+    390,
+    0.32
+   ],
+   [
+    821,
+    295,
+    0.24
+   ],
+   [
+    718,
+    337,
+    0.24
+   ]
+  ]
+ }
+}
