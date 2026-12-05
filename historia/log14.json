@@ -1,0 +1,190 @@
+{
+ "seed": "9001",
+ "minMkm2": 0.3,
+ "counts": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   200,
+   0,
+   0
+  ],
+  [
+   300,
+   0,
+   0
+  ],
+  [
+   400,
+   0,
+   0
+  ],
+  [
+   500,
+   1,
+   1.8
+  ],
+  [
+   600,
+   1,
+   2.3
+  ],
+  [
+   700,
+   3,
+   4.2
+  ],
+  [
+   800,
+   0,
+   0
+  ],
+  [
+   900,
+   0,
+   0
+  ],
+  [
+   1000,
+   0,
+   0
+  ],
+  [
+   1100,
+   1,
+   0.7
+  ],
+  [
+   1200,
+   0,
+   0
+  ]
+ ],
+ "journeys": [
+  {
+   "unit": "u31",
+   "leaves": 450,
+   "docks": 720,
+   "adriftMyr": 270,
+   "maxAreaMkm2": 3,
+   "maxKmFromContinent": 2302,
+   "pathKm": 10296,
+   "medianCmYr": 4.4,
+   "maxCmYr": 6.1,
+   "at": [
+    6.3,
+    -36.9
+   ]
+  },
+  {
+   "unit": "K1",
+   "leaves": 820,
+   "docks": 850,
+   "adriftMyr": 30,
+   "maxAreaMkm2": 1.62,
+   "maxKmFromContinent": 200,
+   "pathKm": 448,
+   "medianCmYr": 3.9,
+   "maxCmYr": 3.9,
+   "at": [
+    0.3,
+    -156.6
+   ]
+  },
+  {
+   "unit": "K13",
+   "leaves": 470,
+   "docks": 490,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 1.93,
+   "maxKmFromContinent": 300,
+   "pathKm": 639,
+   "medianCmYr": 6.4,
+   "maxCmYr": 6.4,
+   "at": [
+    -10.4,
+    -62.5
+   ]
+  },
+  {
+   "unit": "u81",
+   "leaves": 1080,
+   "docks": 1120,
+   "adriftMyr": 40,
+   "maxAreaMkm2": 0.69,
+   "maxKmFromContinent": 1101,
+   "pathKm": 621,
+   "medianCmYr": 2.5,
+   "maxCmYr": 3.1,
+   "at": [
+    52.7,
+    -36.7
+   ]
+  },
+  {
+   "unit": "u28",
+   "leaves": 750,
+   "docks": 770,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.56,
+   "maxKmFromContinent": 200,
+   "pathKm": 351,
+   "medianCmYr": 3.5,
+   "maxCmYr": 3.5,
+   "at": [
+    -30.9,
+    136.5
+   ]
+  }
+ ],
+ "today": [],
+ "events": {
+  "docks": 246,
+  "continentalDocks": 12,
+  "continentalDockMkm2": 3.4,
+  "biggestContinentalDocks": [
+   {
+    "t": 460,
+    "areaMkm2": 1.11
+   },
+   {
+    "t": 828,
+    "areaMkm2": 0.6
+   },
+   {
+    "t": 447,
+    "areaMkm2": 0.31
+   },
+   {
+    "t": 949,
+    "areaMkm2": 0.28
+   },
+   {
+    "t": 625,
+    "areaMkm2": 0.23
+   },
+   {
+    "t": 1082,
+    "areaMkm2": 0.2
+   },
+   {
+    "t": 424,
+    "areaMkm2": 0.18
+   },
+   {
+    "t": 630,
+    "areaMkm2": 0.17
+   }
+  ],
+  "fragments": 117,
+  "microplates": 49
+ }
+}

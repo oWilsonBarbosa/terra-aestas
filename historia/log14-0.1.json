@@ -1,0 +1,425 @@
+{
+ "seed": "9001",
+ "minMkm2": 0.1,
+ "counts": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   100,
+   0,
+   0
+  ],
+  [
+   200,
+   0,
+   0
+  ],
+  [
+   300,
+   1,
+   0.2
+  ],
+  [
+   400,
+   1,
+   0.1
+  ],
+  [
+   500,
+   2,
+   1.9
+  ],
+  [
+   600,
+   2,
+   2.4
+  ],
+  [
+   700,
+   4,
+   4.3
+  ],
+  [
+   800,
+   0,
+   0
+  ],
+  [
+   900,
+   1,
+   0.1
+  ],
+  [
+   1000,
+   2,
+   0.3
+  ],
+  [
+   1100,
+   2,
+   0.8
+  ],
+  [
+   1200,
+   2,
+   0.3
+  ]
+ ],
+ "journeys": [
+  {
+   "unit": "u31",
+   "leaves": 450,
+   "docks": 720,
+   "adriftMyr": 270,
+   "maxAreaMkm2": 3,
+   "maxKmFromContinent": 2302,
+   "pathKm": 10296,
+   "medianCmYr": 4.4,
+   "maxCmYr": 6.1,
+   "at": [
+    6.3,
+    -36.9
+   ]
+  },
+  {
+   "unit": "K1",
+   "leaves": 820,
+   "docks": 850,
+   "adriftMyr": 30,
+   "maxAreaMkm2": 1.62,
+   "maxKmFromContinent": 200,
+   "pathKm": 448,
+   "medianCmYr": 3.9,
+   "maxCmYr": 3.9,
+   "at": [
+    0.3,
+    -156.6
+   ]
+  },
+  {
+   "unit": "K13",
+   "leaves": 470,
+   "docks": 490,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 1.93,
+   "maxKmFromContinent": 300,
+   "pathKm": 639,
+   "medianCmYr": 6.4,
+   "maxCmYr": 6.4,
+   "at": [
+    -10.4,
+    -62.5
+   ]
+  },
+  {
+   "unit": "u30",
+   "leaves": 480,
+   "docks": 500,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 1.84,
+   "maxKmFromContinent": 400,
+   "pathKm": 5045,
+   "medianCmYr": null,
+   "maxCmYr": null,
+   "at": [
+    -16.8,
+    -78
+   ]
+  },
+  {
+   "unit": "u81",
+   "leaves": 1070,
+   "docks": 1120,
+   "adriftMyr": 50,
+   "maxAreaMkm2": 0.69,
+   "maxKmFromContinent": 1101,
+   "pathKm": 1075,
+   "medianCmYr": 3.1,
+   "maxCmYr": 4.5,
+   "at": [
+    52.7,
+    -36.7
+   ]
+  },
+  {
+   "unit": "u30",
+   "leaves": 1090,
+   "docks": null,
+   "adriftMyr": 110,
+   "maxAreaMkm2": 0.23,
+   "maxKmFromContinent": 1001,
+   "pathKm": 4574,
+   "medianCmYr": 4.2,
+   "maxCmYr": 5.6,
+   "at": [
+    -36.6,
+    122.9
+   ]
+  },
+  {
+   "unit": "u81",
+   "leaves": 930,
+   "docks": 1020,
+   "adriftMyr": 90,
+   "maxAreaMkm2": 0.28,
+   "maxKmFromContinent": 1201,
+   "pathKm": 1793,
+   "medianCmYr": 2.9,
+   "maxCmYr": 3.2,
+   "at": [
+    57.7,
+    -31.1
+   ]
+  },
+  {
+   "unit": "u27",
+   "leaves": 590,
+   "docks": 620,
+   "adriftMyr": 30,
+   "maxAreaMkm2": 0.61,
+   "maxKmFromContinent": 200,
+   "pathKm": 11214,
+   "medianCmYr": 58.2,
+   "maxCmYr": 58.2,
+   "at": [
+    -40.1,
+    -81.6
+   ]
+  },
+  {
+   "unit": "u28",
+   "leaves": 750,
+   "docks": 770,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.56,
+   "maxKmFromContinent": 200,
+   "pathKm": 351,
+   "medianCmYr": 3.5,
+   "maxCmYr": 3.5,
+   "at": [
+    -30.9,
+    136.5
+   ]
+  },
+  {
+   "unit": "u57",
+   "leaves": 1050,
+   "docks": 1080,
+   "adriftMyr": 30,
+   "maxAreaMkm2": 0.24,
+   "maxKmFromContinent": 1401,
+   "pathKm": 170,
+   "medianCmYr": 1.6,
+   "maxCmYr": 1.6,
+   "at": [
+    58.1,
+    -31.2
+   ]
+  },
+  {
+   "unit": "u25",
+   "leaves": 160,
+   "docks": 180,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.33,
+   "maxKmFromContinent": 200,
+   "pathKm": 338,
+   "medianCmYr": 3.4,
+   "maxCmYr": 3.4,
+   "at": [
+    -15.2,
+    -40
+   ]
+  },
+  {
+   "unit": "u28",
+   "leaves": 540,
+   "docks": 560,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.32,
+   "maxKmFromContinent": 200,
+   "pathKm": 4217,
+   "medianCmYr": 42.2,
+   "maxCmYr": 42.2,
+   "at": [
+    -29.7,
+    110
+   ]
+  },
+  {
+   "unit": "u28",
+   "leaves": 480,
+   "docks": 500,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.22,
+   "maxKmFromContinent": 200,
+   "pathKm": 449,
+   "medianCmYr": 4.5,
+   "maxCmYr": 4.5,
+   "at": [
+    -20.4,
+    120.9
+   ]
+  },
+  {
+   "unit": "u40",
+   "leaves": 610,
+   "docks": 630,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.22,
+   "maxKmFromContinent": 200,
+   "pathKm": 377,
+   "medianCmYr": 3.8,
+   "maxCmYr": 3.8,
+   "at": [
+    -38.3,
+    -54.8
+   ]
+  },
+  {
+   "unit": "u30",
+   "leaves": 450,
+   "docks": 470,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.19,
+   "maxKmFromContinent": 300,
+   "pathKm": 3022,
+   "medianCmYr": null,
+   "maxCmYr": null,
+   "at": [
+    -25.4,
+    -64.2
+   ]
+  },
+  {
+   "unit": "u81",
+   "leaves": 900,
+   "docks": 920,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.19,
+   "maxKmFromContinent": 200,
+   "pathKm": 115,
+   "medianCmYr": 1.1,
+   "maxCmYr": 1.1,
+   "at": [
+    49,
+    -10.5
+   ]
+  },
+  {
+   "unit": "u50",
+   "leaves": 1080,
+   "docks": 1100,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.17,
+   "maxKmFromContinent": 200,
+   "pathKm": 590,
+   "medianCmYr": 5.9,
+   "maxCmYr": 5.9,
+   "at": [
+    57.7,
+    -89.1
+   ]
+  },
+  {
+   "unit": "u25",
+   "leaves": 630,
+   "docks": 650,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.11,
+   "maxKmFromContinent": 200,
+   "pathKm": 311,
+   "medianCmYr": 3.1,
+   "maxCmYr": 3.1,
+   "at": [
+    -0.6,
+    -95.8
+   ]
+  },
+  {
+   "unit": "u60",
+   "leaves": 740,
+   "docks": 760,
+   "adriftMyr": 20,
+   "maxAreaMkm2": 0.1,
+   "maxKmFromContinent": 300,
+   "pathKm": 244,
+   "medianCmYr": 2.4,
+   "maxCmYr": 2.4,
+   "at": [
+    -79.8,
+    151.3
+   ]
+  }
+ ],
+ "today": [
+  {
+   "terrane": 30,
+   "from": "u30",
+   "purity": 0.61,
+   "areaMkm2": 0.23,
+   "kmToContinent": 801,
+   "plate": 90,
+   "at": [
+    -36.6,
+    122.9
+   ]
+  },
+  {
+   "terrane": 4,
+   "from": "K6",
+   "purity": 0.63,
+   "areaMkm2": 0.1,
+   "kmToContinent": 200,
+   "plate": 89,
+   "at": [
+    28.9,
+    -118.4
+   ]
+  }
+ ],
+ "events": {
+  "docks": 246,
+  "continentalDocks": 12,
+  "continentalDockMkm2": 3.4,
+  "biggestContinentalDocks": [
+   {
+    "t": 460,
+    "areaMkm2": 1.11
+   },
+   {
+    "t": 828,
+    "areaMkm2": 0.6
+   },
+   {
+    "t": 447,
+    "areaMkm2": 0.31
+   },
+   {
+    "t": 949,
+    "areaMkm2": 0.28
+   },
+   {
+    "t": 625,
+    "areaMkm2": 0.23
+   },
+   {
+    "t": 1082,
+    "areaMkm2": 0.2
+   },
+   {
+    "t": 424,
+    "areaMkm2": 0.18
+   },
+   {
+    "t": 630,
+    "areaMkm2": 0.17
+   }
+  ],
+  "fragments": 117,
+  "microplates": 49
+ }
+}
