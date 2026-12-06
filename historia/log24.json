@@ -1,0 +1,550 @@
+{
+ "seed": "9001",
+ "gravityG": 1,
+ "ceilingKm": 9.2,
+ "erosionMPerMyr": 4.6,
+ "landMeanM": 909,
+ "earthLandMeanM": 840,
+ "peaks": [
+  {
+   "heightM": 9917,
+   "at": [
+    2.5,
+    78.7
+   ],
+   "belt": "himalayan",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 7750,
+   "at": [
+    51.4,
+    -92.6
+   ],
+   "belt": "rift",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 7579,
+   "at": [
+    5.5,
+    69.9
+   ],
+   "belt": "himalayan",
+   "quietMyr": 4,
+   "crust": 1
+  },
+  {
+   "heightM": 7484,
+   "at": [
+    42.5,
+    -98.9
+   ],
+   "belt": "rift",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 7284,
+   "at": [
+    47.6,
+    -96.5
+   ],
+   "belt": "rift",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 7053,
+   "at": [
+    58.7,
+    -91.6
+   ],
+   "belt": "rift",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6790,
+   "at": [
+    23.1,
+    -94.3
+   ],
+   "belt": "himalayan",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6707,
+   "at": [
+    -1.7,
+    77.1
+   ],
+   "belt": "ural",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6601,
+   "at": [
+    34.4,
+    -93
+   ],
+   "belt": "himalayan",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6561,
+   "at": [
+    -49.1,
+    -89.2
+   ],
+   "belt": "ural",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6361,
+   "at": [
+    30.1,
+    -95
+   ],
+   "belt": "himalayan",
+   "quietMyr": 0,
+   "crust": 1
+  },
+  {
+   "heightM": 6153,
+   "at": [
+    33.7,
+    -103.9
+   ],
+   "belt": "himalayan",
+   "quietMyr": 0,
+   "crust": 1
+  }
+ ],
+ "hypsometry": [
+  {
+   "fromM": 0,
+   "toM": 100,
+   "pct": 11
+  },
+  {
+   "fromM": 100,
+   "toM": 200,
+   "pct": 11.9
+  },
+  {
+   "fromM": 200,
+   "toM": 500,
+   "pct": 27.4
+  },
+  {
+   "fromM": 500,
+   "toM": 1000,
+   "pct": 21.6
+  },
+  {
+   "fromM": 1000,
+   "toM": 1500,
+   "pct": 8.9
+  },
+  {
+   "fromM": 1500,
+   "toM": 2000,
+   "pct": 5.8
+  },
+  {
+   "fromM": 2000,
+   "toM": 3000,
+   "pct": 6.9
+  },
+  {
+   "fromM": 3000,
+   "toM": 4000,
+   "pct": 3.8
+  },
+  {
+   "fromM": 4000,
+   "toM": 5000,
+   "pct": 1.9
+  },
+  {
+   "fromM": 5000,
+   "toM": 6000,
+   "pct": 0.6
+  },
+  {
+   "fromM": 6000,
+   "toM": 7000,
+   "pct": 0.2
+  },
+  {
+   "fromM": 7000,
+   "toM": 8000,
+   "pct": 0
+  },
+  {
+   "fromM": 8000,
+   "toM": 9000,
+   "pct": 0
+  },
+  {
+   "fromM": 9000,
+   "toM": null,
+   "pct": 0
+  }
+ ],
+ "belts": [
+  {
+   "type": "andean",
+   "quiet": "ativa",
+   "cells": 1065,
+   "medianM": 1154,
+   "p90MaxM": 3912,
+   "maxM": 5979,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "andean",
+   "quiet": "10–150",
+   "cells": 1782,
+   "medianM": 461,
+   "p90MaxM": 2003,
+   "maxM": 4098,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "andean",
+   "quiet": "150–300",
+   "cells": 129,
+   "medianM": 308,
+   "p90MaxM": 1026,
+   "maxM": 1500,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "andean",
+   "quiet": "300–500",
+   "cells": 84,
+   "medianM": 162,
+   "p90MaxM": 697,
+   "maxM": 1169,
+   "videoFrom3000M": 1160
+  },
+  {
+   "type": "andean",
+   "quiet": "500–800",
+   "cells": 16,
+   "medianM": 314,
+   "p90MaxM": 720,
+   "maxM": 871,
+   "videoFrom3000M": 10
+  },
+  {
+   "type": "andean",
+   "quiet": "mais de 800",
+   "cells": 13,
+   "medianM": 204,
+   "p90MaxM": 452,
+   "maxM": 454,
+   "videoFrom3000M": 0
+  },
+  {
+   "type": "laramide",
+   "quiet": "ativa",
+   "cells": 129,
+   "medianM": 1307,
+   "p90MaxM": 3277,
+   "maxM": 4943,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "laramide",
+   "quiet": "10–150",
+   "cells": 216,
+   "medianM": 637,
+   "p90MaxM": 2912,
+   "maxM": 4425,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "laramide",
+   "quiet": "300–500",
+   "cells": 38,
+   "medianM": 154,
+   "p90MaxM": 408,
+   "maxM": 451,
+   "videoFrom3000M": 1160
+  },
+  {
+   "type": "laramide",
+   "quiet": "mais de 800",
+   "cells": 42,
+   "medianM": 148,
+   "p90MaxM": 701,
+   "maxM": 879,
+   "videoFrom3000M": 0
+  },
+  {
+   "type": "ural",
+   "quiet": "ativa",
+   "cells": 484,
+   "medianM": 691,
+   "p90MaxM": 4616,
+   "maxM": 7856,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "ural",
+   "quiet": "10–150",
+   "cells": 197,
+   "medianM": 323,
+   "p90MaxM": 1832,
+   "maxM": 3122,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "ural",
+   "quiet": "150–300",
+   "cells": 78,
+   "medianM": 287,
+   "p90MaxM": 1445,
+   "maxM": 2342,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "himalayan",
+   "quiet": "ativa",
+   "cells": 902,
+   "medianM": 1752,
+   "p90MaxM": 5129,
+   "maxM": 9917,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "himalayan",
+   "quiet": "10–150",
+   "cells": 385,
+   "medianM": 543,
+   "p90MaxM": 2270,
+   "maxM": 5060,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "himalayan",
+   "quiet": "150–300",
+   "cells": 1126,
+   "medianM": 278,
+   "p90MaxM": 1097,
+   "maxM": 2225,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "himalayan",
+   "quiet": "300–500",
+   "cells": 372,
+   "medianM": 239,
+   "p90MaxM": 758,
+   "maxM": 2252,
+   "videoFrom3000M": 1160
+  },
+  {
+   "type": "himalayan",
+   "quiet": "500–800",
+   "cells": 111,
+   "medianM": 194,
+   "p90MaxM": 728,
+   "maxM": 1538,
+   "videoFrom3000M": 10
+  },
+  {
+   "type": "arc",
+   "quiet": "ativa",
+   "cells": 856,
+   "medianM": 239,
+   "p90MaxM": 2161,
+   "maxM": 6017,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "arc",
+   "quiet": "10–150",
+   "cells": 587,
+   "medianM": 253,
+   "p90MaxM": 1964,
+   "maxM": 3405,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "arc",
+   "quiet": "150–300",
+   "cells": 140,
+   "medianM": 229,
+   "p90MaxM": 879,
+   "maxM": 1414,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "arc",
+   "quiet": "300–500",
+   "cells": 26,
+   "medianM": 126,
+   "p90MaxM": 362,
+   "maxM": 456,
+   "videoFrom3000M": 1160
+  },
+  {
+   "type": "rift",
+   "quiet": "ativa",
+   "cells": 290,
+   "medianM": 3830,
+   "p90MaxM": 6494,
+   "maxM": 7750,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "rift",
+   "quiet": "10–150",
+   "cells": 1016,
+   "medianM": 594,
+   "p90MaxM": 2600,
+   "maxM": 4413,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "rift",
+   "quiet": "150–300",
+   "cells": 118,
+   "medianM": 295,
+   "p90MaxM": 1671,
+   "maxM": 2403,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "rift",
+   "quiet": "300–500",
+   "cells": 5,
+   "medianM": 407,
+   "p90MaxM": 1024,
+   "maxM": 1024,
+   "videoFrom3000M": 1160
+  },
+  {
+   "type": "transpression",
+   "quiet": "ativa",
+   "cells": 46,
+   "medianM": 592,
+   "p90MaxM": 2243,
+   "maxM": 3535,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "transpression",
+   "quiet": "10–150",
+   "cells": 44,
+   "medianM": 368,
+   "p90MaxM": 1417,
+   "maxM": 2482,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "transpression",
+   "quiet": "150–300",
+   "cells": 25,
+   "medianM": 272,
+   "p90MaxM": 757,
+   "maxM": 951,
+   "videoFrom3000M": 1965
+  },
+  {
+   "type": "intraplate",
+   "quiet": "ativa",
+   "cells": 26,
+   "medianM": 1062,
+   "p90MaxM": 2419,
+   "maxM": 2524,
+   "videoFrom3000M": 3000
+  },
+  {
+   "type": "intraplate",
+   "quiet": "10–150",
+   "cells": 382,
+   "medianM": 432,
+   "p90MaxM": 2099,
+   "maxM": 3131,
+   "videoFrom3000M": 2632
+  },
+  {
+   "type": "intraplate",
+   "quiet": "150–300",
+   "cells": 31,
+   "medianM": 283,
+   "p90MaxM": 775,
+   "maxM": 804,
+   "videoFrom3000M": 1965
+  }
+ ],
+ "lips": [
+  {
+   "ageMyr": "0–100",
+   "cells": 187,
+   "medianM": 709,
+   "p90MaxM": 3359,
+   "videoFrom3500M": 3270
+  },
+  {
+   "ageMyr": "100–200",
+   "cells": 270,
+   "medianM": 1182,
+   "p90MaxM": 4368,
+   "videoFrom3500M": 2810
+  },
+  {
+   "ageMyr": "200–300",
+   "cells": 175,
+   "medianM": 1184,
+   "p90MaxM": 3225,
+   "videoFrom3500M": 2350
+  },
+  {
+   "ageMyr": "300–500",
+   "cells": 54,
+   "medianM": 694,
+   "p90MaxM": 2955,
+   "videoFrom3500M": 1660
+  },
+  {
+   "ageMyr": "500–800",
+   "cells": 330,
+   "medianM": 1077,
+   "p90MaxM": 4597,
+   "videoFrom3500M": 510
+  },
+  {
+   "ageMyr": "800–1300",
+   "cells": 232,
+   "medianM": 478,
+   "p90MaxM": 2308,
+   "videoFrom3500M": 0
+  }
+ ],
+ "rebound": {
+  "plainMedianM": 282,
+  "plainP90MaxM": 889,
+  "oldBeltsCells": 80,
+  "oldBeltsMedianM": 215,
+  "oldBeltsP90MaxM": 830,
+  "withDeepRootCells": 0,
+  "withDeepRootMedianM": null,
+  "withDeepRootP90MaxM": null
+ },
+ "ice": {
+  "iceKm2": 38235641.67483364,
+  "iceSheets": 4
+ }
+}
