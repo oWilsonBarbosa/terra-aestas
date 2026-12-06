@@ -2,7 +2,7 @@
 
 A Terra Aestas é a semente 9001 do World Orogen (v3.0.1), mantida como está. Onde o gerador simplifica a tectônica que o
 Worldbuilder's Log descreve, o cânone registra o desvio aqui em vez de mudar o mundo. Mudar a física do gerador refaria
-a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão do Log 9; o desvio 6 entrou na revisão do Log 13 o 7 na do Log 14 e o 8 e o 9 na do Log 16.
+a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão do Log 9; o desvio 6 entrou na revisão do Log 13 o 7 na do Log 14, o 8 e o 9 na do Log 16 e o 10 e o 11 na do Log 22.
 
 | # | Desvio | O que o Log descreve | Na Terra Aestas | Como o cânone lê |
 |---|---|---|---|---|
@@ -15,5 +15,7 @@ a história inteira e daria outro planeta. Decidido em 05/12/2026, na revisão d
 | 7 | Poucos microcontinentes, quase todos de arco | Riftes reabrem linhas fracas e lascam a margem; vários microcontinentes sobrevivem até hoje (Zelândia, Seychelles, Kerguelen) | A quebra de S1 não solta nenhum; os que existem (450–750 Ma) são quase todos arcos amadurecidos e reencostam em menos de 50 Ma; hoje só restam fragmentos de até 0,23 Mkm² (Log 14) | Os riftes levam toda a crosta da margem junto (desvio 6); a u31, que vagou 270 Ma, é o microcontinente histórico, e a u30 é o resto que sobrou hoje |
 | 8 | Crátons sob a colisão | Os crátons nunca entram na sobreposição da colisão | Até 1,5 Mkm² de cráton sob outra placa, em 43 dos 121 quadros de 10 Ma, sobretudo na reunião de S2 (Log 16) | A borda do cráton afunda sob a outra placa por algumas dezenas de milhões de anos; no mapa de hoje só aparecem as colisões ativas |
 | 9 | Arcos largos demais | Um arco acresce uma faixa de largura igual à metade da sua idade (Ma → km) | Os arcos têm 7,6 vezes a área da regra na mediana; três planaltos de arco de 8 a 12,6 Mkm², com 900 a 1.800 km de largura (Log 16) | São planaltos de arco: arcos empilhados por centenas de milhões de anos, como uma Indonésia inteira soldada |
+| 10 | Ilhas de ponto quente que não seguem a velocidade | Placa lenta: ilha grande e cadeia longa de 4–6 ilhas; placa rápida: ilha pequena, sem cadeia; teto de uns 16.000 km² (o Havaí) | As placas lentas seguem a regra (Geige, 102 km a cada 10 Ma: 48.000 km² sobre a pluma e 4 ilhas na cadeia), mas as duas mais rápidas também têm ilhas grandes: Hadaim e Thausubein, ~500 km a cada 10 Ma, com 18.000 a 38.000 km² sobre a pluma e cadeias de 2 a 4 ilhas (Log 22) | O tamanho da ilha sai da força de cada pluma e dos seus pulsos mais que da velocidade; Hadaim e Thausubein são plumas fortes, como a Islândia ou a Reunião |
+| 11 | Menos terra que a Terra | A terra fica perto dos 29 % da Terra, com 1,5–2,5 pontos de folga para recortar as costas | A terra acima do mar cobre 24,5 % do planeta (22,5 % de crosta continental mais 2 pontos de ilhas de arco), 4,7 pontos abaixo da Terra (Log 22) | É um mundo mais oceânico, consequência dos 13 % de crosta continental do início; as costas exportadas já são as finais, sem folga para recortar |
 
-Detalhes e números: os Logs 9, 11, 13, 14 e 16 da Terra Aestas e `historia/log9.json`, `log11.json`, `log13.json`, `log14.json` e `log16.json` (gerados pelos scripts em `tools/avaliacao/`).
+Detalhes e números: os Logs 9, 11, 13, 14, 16 e 22 da Terra Aestas e `historia/log9.json`, `log11.json`, `log13.json`, `log14.json`, `log16.json` e `log22.json` (gerados pelos scripts em `tools/avaliacao/`).
