@@ -1,0 +1,403 @@
+{
+ "seed": "9001",
+ "continents": [
+  {
+   "c": "C1",
+   "areaMkm2": 43.7,
+   "centre": [
+    -81.6,
+    37.8
+   ],
+   "cratons": [
+    "K2",
+    "K6",
+    "K7",
+    "K12",
+    "K14"
+   ]
+  },
+  {
+   "c": "C2",
+   "areaMkm2": 33.9,
+   "centre": [
+    29.5,
+    -98.4
+   ],
+   "cratons": [
+    "K3",
+    "K8",
+    "K10"
+   ]
+  },
+  {
+   "c": "C3",
+   "areaMkm2": 25.4,
+   "centre": [
+    19.1,
+    -23
+   ],
+   "cratons": [
+    "K1",
+    "K4",
+    "K5",
+    "K11",
+    "K13"
+   ]
+  },
+  {
+   "c": "C4",
+   "areaMkm2": 11.5,
+   "centre": [
+    -6.8,
+    72.6
+   ],
+   "cratons": [
+    "K9"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "C1|C2",
+   "spans": [
+    [
+     0,
+     720
+    ],
+    [
+     740,
+     1100
+    ]
+   ],
+   "lastParted": 1100,
+   "apartMyr": 100
+  },
+  {
+   "pair": "C1|C3",
+   "spans": [
+    [
+     0,
+     1140
+    ]
+   ],
+   "lastParted": 1140,
+   "apartMyr": 60
+  },
+  {
+   "pair": "C1|C4",
+   "spans": [
+    [
+     0,
+     160
+    ],
+    [
+     620,
+     650
+    ]
+   ],
+   "lastParted": 650,
+   "apartMyr": 550
+  },
+  {
+   "pair": "C2|C3",
+   "spans": [
+    [
+     0,
+     1100
+    ]
+   ],
+   "lastParted": 1100,
+   "apartMyr": 100
+  },
+  {
+   "pair": "C2|C4",
+   "spans": [
+    [
+     0,
+     310
+    ],
+    [
+     560,
+     780
+    ]
+   ],
+   "lastParted": 780,
+   "apartMyr": 420
+  },
+  {
+   "pair": "C3|C4",
+   "spans": [
+    [
+     0,
+     780
+    ]
+   ],
+   "lastParted": 780,
+   "apartMyr": 420
+  }
+ ],
+ "alone": [
+  {
+   "c": "C1",
+   "aloneSince": 1140,
+   "aloneMyr": 60
+  },
+  {
+   "c": "C2",
+   "aloneSince": 1100,
+   "aloneMyr": 100
+  },
+  {
+   "c": "C3",
+   "aloneSince": 1140,
+   "aloneMyr": 60
+  },
+  {
+   "c": "C4",
+   "aloneSince": 780,
+   "aloneMyr": 420
+  }
+ ],
+ "pockets": [
+  {
+   "areaMkm2": 0.1,
+   "at": [
+    16.2,
+    -105.6
+   ],
+   "oceanCrustPct": 100,
+   "ageMedianMyr": 85
+  }
+ ],
+ "steps": [
+  {
+   "from": 0,
+   "to": 100,
+   "rifts": 2,
+   "collisionsAndSutures": 0,
+   "tilt": "aquece",
+   "lips": 9,
+   "bigLipMkm2": 2.1,
+   "masses": 2,
+   "contPct": 13
+  },
+  {
+   "from": 100,
+   "to": 200,
+   "rifts": 3,
+   "collisionsAndSutures": 1,
+   "tilt": "aquece",
+   "lips": 7,
+   "bigLipMkm2": 3,
+   "masses": 4,
+   "contPct": 13.6
+  },
+  {
+   "from": 200,
+   "to": 300,
+   "rifts": 1,
+   "collisionsAndSutures": 1,
+   "tilt": "neutro",
+   "lips": 2,
+   "bigLipMkm2": 2.3,
+   "masses": 5,
+   "contPct": 14.7
+  },
+  {
+   "from": 300,
+   "to": 400,
+   "rifts": 2,
+   "collisionsAndSutures": 4,
+   "tilt": "esfria",
+   "lips": 4,
+   "bigLipMkm2": 4.2,
+   "masses": 6,
+   "contPct": 15.7
+  },
+  {
+   "from": 400,
+   "to": 500,
+   "rifts": 1,
+   "collisionsAndSutures": 4,
+   "tilt": "esfria",
+   "lips": 9,
+   "bigLipMkm2": 2.4,
+   "masses": 5,
+   "contPct": 16.2
+  },
+  {
+   "from": 500,
+   "to": 600,
+   "rifts": 0,
+   "collisionsAndSutures": 4,
+   "tilt": "esfria",
+   "lips": 3,
+   "bigLipMkm2": 1.6,
+   "masses": 7,
+   "contPct": 16.8
+  },
+  {
+   "from": 600,
+   "to": 700,
+   "rifts": 2,
+   "collisionsAndSutures": 4,
+   "tilt": "esfria",
+   "lips": 4,
+   "bigLipMkm2": 2.8,
+   "masses": 3,
+   "contPct": 17.6
+  },
+  {
+   "from": 700,
+   "to": 800,
+   "rifts": 2,
+   "collisionsAndSutures": 10,
+   "tilt": "esfria",
+   "lips": 2,
+   "bigLipMkm2": 1.1,
+   "masses": 5,
+   "contPct": 18.9
+  },
+  {
+   "from": 800,
+   "to": 900,
+   "rifts": 1,
+   "collisionsAndSutures": 9,
+   "tilt": "esfria",
+   "lips": 1,
+   "bigLipMkm2": 0.3,
+   "masses": 4,
+   "contPct": 19.9
+  },
+  {
+   "from": 900,
+   "to": 1000,
+   "rifts": 2,
+   "collisionsAndSutures": 7,
+   "tilt": "esfria",
+   "lips": 5,
+   "bigLipMkm2": 3.2,
+   "masses": 3,
+   "contPct": 21.3
+  },
+  {
+   "from": 1000,
+   "to": 1100,
+   "rifts": 1,
+   "collisionsAndSutures": 4,
+   "tilt": "esfria",
+   "lips": 5,
+   "bigLipMkm2": 3,
+   "masses": 3,
+   "contPct": 21.8
+  },
+  {
+   "from": 1100,
+   "to": 1200,
+   "rifts": 2,
+   "collisionsAndSutures": 6,
+   "tilt": "esfria",
+   "lips": 3,
+   "bigLipMkm2": 4.5,
+   "masses": 4,
+   "contPct": 22.4
+  }
+ ],
+ "cycle": [
+  {
+   "t": 0,
+   "kind": "supercontinent",
+   "share": 0.94,
+   "periodMyr": 692
+  },
+  {
+   "t": 90,
+   "kind": "dispersed",
+   "share": 0.43
+  },
+  {
+   "t": 990,
+   "kind": "supercontinent",
+   "share": 0.74,
+   "periodMyr": 604
+  },
+  {
+   "t": 1130,
+   "kind": "dispersed",
+   "share": 0.53
+  }
+ ],
+ "crust": [
+  [
+   0,
+   12.8,
+   0.2
+  ],
+  [
+   100,
+   13.3,
+   10.1
+  ],
+  [
+   200,
+   14.3,
+   14.3
+  ],
+  [
+   300,
+   15.3,
+   17.5
+  ],
+  [
+   400,
+   15.8,
+   10.7
+  ],
+  [
+   500,
+   16.8,
+   0
+  ],
+  [
+   600,
+   16.9,
+   0.7
+  ],
+  [
+   700,
+   17.6,
+   3.8
+  ],
+  [
+   800,
+   18.7,
+   13.2
+  ],
+  [
+   900,
+   20.5,
+   10.4
+  ],
+  [
+   1000,
+   20.8,
+   6.7
+  ],
+  [
+   1100,
+   22.6,
+   7.9
+  ],
+  [
+   1200,
+   22.5,
+   20
+  ]
+ ],
+ "cycleNow": {
+  "state": "dispersed",
+  "since": 1130,
+  "share": 0.3,
+  "landmasses": 4
+ }
+}
