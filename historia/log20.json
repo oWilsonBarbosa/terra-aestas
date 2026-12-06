@@ -1,0 +1,547 @@
+{
+ "seed": "9001",
+ "graph": {
+  "plates": 10,
+  "platePairs": 33,
+  "tripleJunctions": 36,
+  "ridgeKm": 147709,
+  "trenchKm": 67550,
+  "transformKm": 104277,
+  "collisionKm": 20115,
+  "byMain": {
+   "ridge": 21,
+   "trench": 11,
+   "transform": 0,
+   "collision": 0,
+   "other": 1
+  },
+  "pairs": [
+   {
+    "pair": "88|90",
+    "km": 30022,
+    "main": "ridge",
+    "mix": {
+     "ridge": 55,
+     "trench": 24,
+     "transform": 14,
+     "collision": 8
+    }
+   },
+   {
+    "pair": "79|89",
+    "km": 21676,
+    "main": "trench",
+    "mix": {
+     "ridge": 20,
+     "trench": 34,
+     "transform": 28,
+     "collision": 18
+    }
+   },
+   {
+    "pair": "1|90",
+    "km": 21676,
+    "main": "ridge",
+    "mix": {
+     "ridge": 44,
+     "trench": 41,
+     "transform": 15
+    }
+   },
+   {
+    "pair": "90|91",
+    "km": 20715,
+    "main": "trench",
+    "mix": {
+     "ridge": 25,
+     "trench": 58,
+     "transform": 17
+    }
+   },
+   {
+    "pair": "82|89",
+    "km": 19695,
+    "main": "trench",
+    "mix": {
+     "ridge": 20,
+     "trench": 64,
+     "transform": 16
+    }
+   },
+   {
+    "pair": "90|92",
+    "km": 18794,
+    "main": "trench",
+    "mix": {
+     "ridge": 45,
+     "trench": 48,
+     "transform": 7,
+     "other": 1
+    }
+   },
+   {
+    "pair": "82|86",
+    "km": 17653,
+    "main": "trench",
+    "mix": {
+     "ridge": 14,
+     "trench": 50,
+     "transform": 36
+    }
+   },
+   {
+    "pair": "87|90",
+    "km": 13330,
+    "main": "trench",
+    "mix": {
+     "ridge": 15,
+     "trench": 57,
+     "transform": 28
+    }
+   },
+   {
+    "pair": "79|88",
+    "km": 11829,
+    "main": "ridge",
+    "mix": {
+     "ridge": 65,
+     "trench": 24,
+     "transform": 11
+    }
+   },
+   {
+    "pair": "82|90",
+    "km": 11108,
+    "main": "ridge",
+    "mix": {
+     "ridge": 88,
+     "trench": 4,
+     "transform": 8
+    }
+   },
+   {
+    "pair": "79|86",
+    "km": 10328,
+    "main": "ridge",
+    "mix": {
+     "ridge": 42,
+     "trench": 38,
+     "transform": 20
+    }
+   },
+   {
+    "pair": "89|91",
+    "km": 10027,
+    "main": "ridge",
+    "mix": {
+     "ridge": 89,
+     "trench": 11,
+     "transform": 1
+    }
+   },
+   {
+    "pair": "89|90",
+    "km": 7205,
+    "main": "ridge",
+    "mix": {
+     "ridge": 58,
+     "trench": 41,
+     "transform": 2
+    }
+   },
+   {
+    "pair": "86|90",
+    "km": 5704,
+    "main": "ridge",
+    "mix": {
+     "ridge": 80,
+     "trench": 16,
+     "transform": 4
+    }
+   },
+   {
+    "pair": "86|89",
+    "km": 4804,
+    "main": "trench",
+    "mix": {
+     "ridge": 26,
+     "trench": 60,
+     "transform": 14
+    }
+   },
+   {
+    "pair": "88|89",
+    "km": 4744,
+    "main": "trench",
+    "mix": {
+     "ridge": 1,
+     "trench": 86,
+     "transform": 13
+    }
+   },
+   {
+    "pair": "1|89",
+    "km": 4383,
+    "main": "ridge",
+    "mix": {
+     "ridge": 77,
+     "trench": 21,
+     "transform": 3
+    }
+   },
+   {
+    "pair": "79|87",
+    "km": 3483,
+    "main": "ridge",
+    "mix": {
+     "ridge": 100
+    }
+   },
+   {
+    "pair": "92|94",
+    "km": 2942,
+    "main": "trench",
+    "mix": {
+     "ridge": 37,
+     "trench": 49,
+     "transform": 14
+    }
+   },
+   {
+    "pair": "87|88",
+    "km": 2762,
+    "main": "ridge",
+    "mix": {
+     "ridge": 100
+    }
+   },
+   {
+    "pair": "86|92",
+    "km": 1861,
+    "main": "ridge",
+    "mix": {
+     "ridge": 48,
+     "trench": 6,
+     "transform": 45
+    }
+   },
+   {
+    "pair": "1|79",
+    "km": 1561,
+    "main": "other",
+    "mix": {
+     "ridge": 27,
+     "trench": 4,
+     "transform": 15,
+     "other": 54
+    }
+   },
+   {
+    "pair": "1|82",
+    "km": 1321,
+    "main": "ridge",
+    "mix": {
+     "ridge": 73,
+     "trench": 18,
+     "transform": 9
+    }
+   },
+   {
+    "pair": "1|91",
+    "km": 1141,
+    "main": "ridge",
+    "mix": {
+     "ridge": 63,
+     "trench": 26,
+     "transform": 11
+    }
+   },
+   {
+    "pair": "86|87",
+    "km": 1081,
+    "main": "ridge",
+    "mix": {
+     "ridge": 83,
+     "trench": 11,
+     "transform": 6
+    }
+   },
+   {
+    "pair": "1|86",
+    "km": 600,
+    "main": "ridge",
+    "mix": {
+     "ridge": 60,
+     "transform": 40
+    }
+   },
+   {
+    "pair": "82|92",
+    "km": 600,
+    "main": "trench",
+    "mix": {
+     "ridge": 10,
+     "trench": 60,
+     "transform": 30
+    }
+   },
+   {
+    "pair": "1|88",
+    "km": 540,
+    "main": "trench",
+    "mix": {
+     "trench": 100
+    }
+   },
+   {
+    "pair": "90|94",
+    "km": 540,
+    "main": "ridge",
+    "mix": {
+     "ridge": 100
+    }
+   },
+   {
+    "pair": "68|91",
+    "km": 480,
+    "main": "ridge",
+    "mix": {
+     "ridge": 50,
+     "trench": 50
+    }
+   },
+   {
+    "pair": "1|92",
+    "km": 360,
+    "main": "ridge",
+    "mix": {
+     "ridge": 67,
+     "trench": 33
+    }
+   },
+   {
+    "pair": "68|90",
+    "km": 120,
+    "main": "ridge",
+    "mix": {
+     "ridge": 100
+    }
+   },
+   {
+    "pair": "1|94",
+    "km": 60,
+    "main": "ridge",
+    "mix": {
+     "ridge": 100
+    }
+   }
+  ],
+  "tiling": {
+   "uncoveredPctNow": 0,
+   "uncoveredMaxPct": 0,
+   "claimedTwicePctNow": 0.25,
+   "claimedTwiceMedianPct": 0.08
+  }
+ },
+ "counts": [
+  [
+   0,
+   1
+  ],
+  [
+   50,
+   3
+  ],
+  [
+   100,
+   3
+  ],
+  [
+   150,
+   6
+  ],
+  [
+   200,
+   11
+  ],
+  [
+   250,
+   11
+  ],
+  [
+   300,
+   13
+  ],
+  [
+   350,
+   12
+  ],
+  [
+   400,
+   13
+  ],
+  [
+   450,
+   12
+  ],
+  [
+   500,
+   14
+  ],
+  [
+   550,
+   12
+  ],
+  [
+   600,
+   12
+  ],
+  [
+   650,
+   15
+  ],
+  [
+   700,
+   13
+  ],
+  [
+   750,
+   12
+  ],
+  [
+   800,
+   14
+  ],
+  [
+   850,
+   14
+  ],
+  [
+   900,
+   14
+  ],
+  [
+   950,
+   13
+  ],
+  [
+   1000,
+   12
+  ],
+  [
+   1050,
+   7
+  ],
+  [
+   1100,
+   9
+  ],
+  [
+   1150,
+   10
+  ],
+  [
+   1200,
+   10
+  ]
+ ],
+ "lives": {
+  "total": 93,
+  "ended": 83,
+  "lifeMedianMyr": 60,
+  "lifeMaxMyr": 910,
+  "alive": 10
+ },
+ "growth": [
+  {
+   "plate": 90,
+   "nowMkm2": 175.4,
+   "ago20": 176.9,
+   "ago40": 176.1,
+   "ago60": 160.9,
+   "ago100": null,
+   "bornAt": 1130,
+   "rateMkm2PerMyr": -0.02
+  },
+  {
+   "plate": 89,
+   "nowMkm2": 113.4,
+   "ago20": 87.5,
+   "ago40": 74.2,
+   "ago60": 40.5,
+   "ago100": null,
+   "bornAt": 1120,
+   "rateMkm2PerMyr": 0.98
+  },
+  {
+   "plate": 88,
+   "nowMkm2": 77.6,
+   "ago20": 71,
+   "ago40": 70.6,
+   "ago60": 66,
+   "ago100": 222.3,
+   "bornAt": 1100,
+   "rateMkm2PerMyr": 0.17
+  },
+  {
+   "plate": 79,
+   "nowMkm2": 50.8,
+   "ago20": 47.9,
+   "ago40": 45.9,
+   "ago60": 50.9,
+   "ago100": 39.8,
+   "bornAt": 990,
+   "rateMkm2PerMyr": 0.12
+  },
+  {
+   "plate": 82,
+   "nowMkm2": 28.8,
+   "ago20": 34.5,
+   "ago40": 22.2,
+   "ago60": 35.2,
+   "ago100": 62.2,
+   "bornAt": 1000,
+   "rateMkm2PerMyr": 0.17
+  },
+  {
+   "plate": 86,
+   "nowMkm2": 22.9,
+   "ago20": 36,
+   "ago40": 61.1,
+   "ago60": 80.9,
+   "ago100": 64,
+   "bornAt": 1080,
+   "rateMkm2PerMyr": -0.96
+  },
+  {
+   "plate": 91,
+   "nowMkm2": 20,
+   "ago20": 28.6,
+   "ago40": 36.6,
+   "ago60": 28.4,
+   "ago100": null,
+   "bornAt": 1140,
+   "rateMkm2PerMyr": -0.42
+  },
+  {
+   "plate": 92,
+   "nowMkm2": 10.7,
+   "ago20": 14.2,
+   "ago40": null,
+   "ago60": null,
+   "ago100": null,
+   "bornAt": 1170,
+   "rateMkm2PerMyr": null
+  },
+  {
+   "plate": 87,
+   "nowMkm2": 7.9,
+   "ago20": 7.2,
+   "ago40": 6.8,
+   "ago60": 7.4,
+   "ago100": 10,
+   "bornAt": 1080,
+   "rateMkm2PerMyr": 0.03
+  }
+ ]
+}
