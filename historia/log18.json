@@ -1,0 +1,1660 @@
+{
+ "seed": "9001",
+ "lips": {
+  "count": 54,
+  "onLand": 14,
+  "perBillionYears": 45,
+  "gapMedianMyr": 15,
+  "gapMaxMyr": 72,
+  "areaMedianMkm2": 0.85,
+  "areaMaxMkm2": 4.49,
+  "within15MyrOfRiftPct": 46,
+  "first100Myr": 9,
+  "supercontinentAt": [
+   0,
+   990
+  ],
+  "dispersedAt": [
+   90,
+   1130
+  ],
+  "list": [
+   {
+    "t": 16,
+    "onLand": false,
+    "areaMkm2": 2.09,
+    "name": "Hauhur Plateau",
+    "hotspot": 6
+   },
+   {
+    "t": 20,
+    "onLand": true,
+    "areaMkm2": 0.23,
+    "name": "Khosor Traps",
+    "hotspot": 7
+   },
+   {
+    "t": 46,
+    "onLand": false,
+    "areaMkm2": 0.43,
+    "name": "Peileitak Plateau",
+    "hotspot": 8
+   },
+   {
+    "t": 60,
+    "onLand": false,
+    "areaMkm2": 0.87,
+    "name": "Favein Plateau",
+    "hotspot": 9
+   },
+   {
+    "t": 68,
+    "onLand": true,
+    "areaMkm2": 0.47,
+    "name": "Daukosa Traps",
+    "hotspot": 10
+   },
+   {
+    "t": 78,
+    "onLand": false,
+    "areaMkm2": 0.43,
+    "name": "Betola Plateau",
+    "hotspot": 11
+   },
+   {
+    "t": 84,
+    "onLand": false,
+    "areaMkm2": 0.54,
+    "name": "Saruk Plateau",
+    "hotspot": 12
+   },
+   {
+    "t": 90,
+    "onLand": true,
+    "areaMkm2": 0.38,
+    "name": "Thaipoton Traps",
+    "hotspot": 13
+   },
+   {
+    "t": 98,
+    "onLand": false,
+    "areaMkm2": 0.91,
+    "name": "Theifam Plateau",
+    "hotspot": 14
+   },
+   {
+    "t": 106,
+    "onLand": false,
+    "areaMkm2": 0.78,
+    "name": "Thomern Plateau",
+    "hotspot": 15
+   },
+   {
+    "t": 124,
+    "onLand": false,
+    "areaMkm2": 0.48,
+    "name": "Khanar Plateau",
+    "hotspot": 16
+   },
+   {
+    "t": 130,
+    "onLand": false,
+    "areaMkm2": 2.3,
+    "name": "Meideil Plateau",
+    "hotspot": 17
+   },
+   {
+    "t": 137,
+    "onLand": false,
+    "areaMkm2": 0.4,
+    "name": "Lubushaun Plateau",
+    "hotspot": 18
+   },
+   {
+    "t": 140,
+    "onLand": false,
+    "areaMkm2": 3.02,
+    "name": "Bihenir Plateau",
+    "hotspot": 19
+   },
+   {
+    "t": 145,
+    "onLand": false,
+    "areaMkm2": 0.75,
+    "name": "Gufunor Plateau",
+    "hotspot": 20
+   },
+   {
+    "t": 176,
+    "onLand": false,
+    "areaMkm2": 0.75,
+    "name": "Reifa Plateau",
+    "hotspot": 21
+   },
+   {
+    "t": 229,
+    "onLand": false,
+    "areaMkm2": 1.35,
+    "name": "Thameidin Plateau",
+    "hotspot": 22
+   },
+   {
+    "t": 279,
+    "onLand": false,
+    "areaMkm2": 2.35,
+    "name": "Sazai Plateau",
+    "hotspot": 23
+   },
+   {
+    "t": 321,
+    "onLand": true,
+    "areaMkm2": 3.7,
+    "name": "Bugeil Traps",
+    "hotspot": 24
+   },
+   {
+    "t": 356,
+    "onLand": false,
+    "areaMkm2": 0.31,
+    "name": "Luraur Plateau",
+    "hotspot": 25
+   },
+   {
+    "t": 368,
+    "onLand": false,
+    "areaMkm2": 4.18,
+    "name": "Khomailaul Plateau",
+    "hotspot": 26
+   },
+   {
+    "t": 391,
+    "onLand": false,
+    "areaMkm2": 1.03,
+    "name": "Pikhu Plateau",
+    "hotspot": 27
+   },
+   {
+    "t": 403,
+    "onLand": true,
+    "areaMkm2": 2.42,
+    "name": "Dames Traps",
+    "hotspot": 28
+   },
+   {
+    "t": 421,
+    "onLand": false,
+    "areaMkm2": 0.27,
+    "name": "Khoshaukheirn Plateau",
+    "hotspot": 29
+   },
+   {
+    "t": 438,
+    "onLand": false,
+    "areaMkm2": 0.88,
+    "name": "Rusaus Plateau",
+    "hotspot": 30
+   },
+   {
+    "t": 463,
+    "onLand": false,
+    "areaMkm2": 0.85,
+    "name": "Tihausa Plateau",
+    "hotspot": 31
+   },
+   {
+    "t": 478,
+    "onLand": false,
+    "areaMkm2": 2.17,
+    "name": "Vipobam Plateau",
+    "hotspot": 32
+   },
+   {
+    "t": 479,
+    "onLand": false,
+    "areaMkm2": 0.34,
+    "name": "Natam Plateau",
+    "hotspot": 33
+   },
+   {
+    "t": 488,
+    "onLand": true,
+    "areaMkm2": 1.48,
+    "name": "Sikhan Traps",
+    "hotspot": 34
+   },
+   {
+    "t": 491,
+    "onLand": false,
+    "areaMkm2": 0.82,
+    "name": "Nasir Plateau",
+    "hotspot": 35
+   },
+   {
+    "t": 493,
+    "onLand": false,
+    "areaMkm2": 0.41,
+    "name": "Kakan Plateau",
+    "hotspot": 36
+   },
+   {
+    "t": 505,
+    "onLand": true,
+    "areaMkm2": 0.34,
+    "name": "Faudas Traps",
+    "hotspot": 37
+   },
+   {
+    "t": 563,
+    "onLand": false,
+    "areaMkm2": 0.41,
+    "name": "Hatheik Plateau",
+    "hotspot": 38
+   },
+   {
+    "t": 564,
+    "onLand": false,
+    "areaMkm2": 1.58,
+    "name": "Galaul Plateau",
+    "hotspot": 39
+   },
+   {
+    "t": 623,
+    "onLand": false,
+    "areaMkm2": 0.28,
+    "name": "Zuthikok Plateau",
+    "hotspot": 40
+   },
+   {
+    "t": 654,
+    "onLand": false,
+    "areaMkm2": 2.08,
+    "name": "Tikaham Plateau",
+    "hotspot": 41
+   },
+   {
+    "t": 663,
+    "onLand": true,
+    "areaMkm2": 0.54,
+    "name": "Guli Traps",
+    "hotspot": 42
+   },
+   {
+    "t": 665,
+    "onLand": false,
+    "areaMkm2": 2.82,
+    "name": "Kaihaur Plateau",
+    "hotspot": 43
+   },
+   {
+    "t": 703,
+    "onLand": true,
+    "areaMkm2": 0.23,
+    "name": "Vanom Traps",
+    "hotspot": 44
+   },
+   {
+    "t": 775,
+    "onLand": false,
+    "areaMkm2": 1.08,
+    "name": "Gefo Plateau",
+    "hotspot": 45
+   },
+   {
+    "t": 835,
+    "onLand": true,
+    "areaMkm2": 0.34,
+    "name": "Shozauk Traps",
+    "hotspot": 46
+   },
+   {
+    "t": 901,
+    "onLand": false,
+    "areaMkm2": 0.83,
+    "name": "Fapos Plateau",
+    "hotspot": 47
+   },
+   {
+    "t": 909,
+    "onLand": false,
+    "areaMkm2": 0.33,
+    "name": "Faunen Plateau",
+    "hotspot": 48
+   },
+   {
+    "t": 925,
+    "onLand": false,
+    "areaMkm2": 3.16,
+    "name": "Zeihauneth Plateau",
+    "hotspot": 49
+   },
+   {
+    "t": 931,
+    "onLand": true,
+    "areaMkm2": 1.56,
+    "name": "Zakorn Traps",
+    "hotspot": 50
+   },
+   {
+    "t": 986,
+    "onLand": true,
+    "areaMkm2": 0.2,
+    "name": "Feibaufaurn Traps",
+    "hotspot": 51
+   },
+   {
+    "t": 1013,
+    "onLand": false,
+    "areaMkm2": 2.96,
+    "name": "Thausubein Plateau",
+    "hotspot": 52
+   },
+   {
+    "t": 1039,
+    "onLand": false,
+    "areaMkm2": 1.15,
+    "name": "Naubei Plateau",
+    "hotspot": 53
+   },
+   {
+    "t": 1054,
+    "onLand": true,
+    "areaMkm2": 2.09,
+    "name": "Besa Traps",
+    "hotspot": 54
+   },
+   {
+    "t": 1072,
+    "onLand": true,
+    "areaMkm2": 0.66,
+    "name": "Masheikeith Traps",
+    "hotspot": 55
+   },
+   {
+    "t": 1078,
+    "onLand": false,
+    "areaMkm2": 0.69,
+    "name": "Zuthan Plateau",
+    "hotspot": 56
+   },
+   {
+    "t": 1105,
+    "onLand": false,
+    "areaMkm2": 2.52,
+    "name": "Geige Plateau",
+    "hotspot": 57
+   },
+   {
+    "t": 1131,
+    "onLand": false,
+    "areaMkm2": 4.49,
+    "name": "Rushularn Plateau",
+    "hotspot": 58
+   },
+   {
+    "t": 1159,
+    "onLand": false,
+    "areaMkm2": 0.98,
+    "name": "Hadaim Plateau",
+    "hotspot": 59
+   }
+  ]
+ },
+ "lipRemains": [
+  {
+   "eruptedMyrAgo": 41,
+   "areaMkm2": 0.41,
+   "wornKmMedian": 0.18,
+   "thickKmMedian": 1.85,
+   "at": [
+    12.4,
+    -4.3
+   ]
+  },
+  {
+   "eruptedMyrAgo": 95,
+   "areaMkm2": 0.94,
+   "wornKmMedian": 0.45,
+   "thickKmMedian": 1.67,
+   "at": [
+    -8,
+    -106.1
+   ]
+  },
+  {
+   "eruptedMyrAgo": 103,
+   "areaMkm2": 0.05,
+   "wornKmMedian": 0.48,
+   "thickKmMedian": 10,
+   "at": [
+    6.6,
+    61.6
+   ]
+  },
+  {
+   "eruptedMyrAgo": 122,
+   "areaMkm2": 0.23,
+   "wornKmMedian": 0.45,
+   "thickKmMedian": 1.75,
+   "at": [
+    -16.7,
+    85.5
+   ]
+  },
+  {
+   "eruptedMyrAgo": 128,
+   "areaMkm2": 0.48,
+   "wornKmMedian": 0.61,
+   "thickKmMedian": 1.78,
+   "at": [
+    0.3,
+    71.5
+   ]
+  },
+  {
+   "eruptedMyrAgo": 146,
+   "areaMkm2": 1.43,
+   "wornKmMedian": 0.58,
+   "thickKmMedian": 1.73,
+   "at": [
+    31.8,
+    -59.7
+   ]
+  },
+  {
+   "eruptedMyrAgo": 161,
+   "areaMkm2": 0.29,
+   "wornKmMedian": 0.76,
+   "thickKmMedian": 1.67,
+   "at": [
+    9.2,
+    60.3
+   ]
+  },
+  {
+   "eruptedMyrAgo": 187,
+   "areaMkm2": 0.42,
+   "wornKmMedian": 0.82,
+   "thickKmMedian": 1.7,
+   "at": [
+    32.7,
+    11
+   ]
+  },
+  {
+   "eruptedMyrAgo": 214,
+   "areaMkm2": 0.08,
+   "wornKmMedian": 1.01,
+   "thickKmMedian": 1.82,
+   "at": [
+    26.5,
+    -21.9
+   ]
+  },
+  {
+   "eruptedMyrAgo": 275,
+   "areaMkm2": 1.15,
+   "wornKmMedian": 1.09,
+   "thickKmMedian": 1.74,
+   "at": [
+    -20,
+    24.6
+   ]
+  },
+  {
+   "eruptedMyrAgo": 365,
+   "areaMkm2": 0.29,
+   "wornKmMedian": 1.54,
+   "thickKmMedian": 1.71,
+   "at": [
+    -10.7,
+    -46.3
+   ]
+  },
+  {
+   "eruptedMyrAgo": 425,
+   "areaMkm2": 0.1,
+   "wornKmMedian": 2.02,
+   "thickKmMedian": 1.91,
+   "at": [
+    6.6,
+    -121.3
+   ]
+  },
+  {
+   "eruptedMyrAgo": 492,
+   "areaMkm2": 0.05,
+   "wornKmMedian": 2.33,
+   "thickKmMedian": 1.71,
+   "at": [
+    8.9,
+    -43.9
+   ]
+  },
+  {
+   "eruptedMyrAgo": 497,
+   "areaMkm2": 0.09,
+   "wornKmMedian": 2.25,
+   "thickKmMedian": 1.67,
+   "at": [
+    -8.4,
+    62.7
+   ]
+  },
+  {
+   "eruptedMyrAgo": 537,
+   "areaMkm2": 0.13,
+   "wornKmMedian": 2.6,
+   "thickKmMedian": 1.69,
+   "at": [
+    13.6,
+    -87.6
+   ]
+  },
+  {
+   "eruptedMyrAgo": 636,
+   "areaMkm2": 0.14,
+   "wornKmMedian": 2.74,
+   "thickKmMedian": 1.07,
+   "at": [
+    36.7,
+    -25.6
+   ]
+  },
+  {
+   "eruptedMyrAgo": 637,
+   "areaMkm2": 0.08,
+   "wornKmMedian": 2.62,
+   "thickKmMedian": 1.84,
+   "at": [
+    -67.6,
+    -93
+   ]
+  },
+  {
+   "eruptedMyrAgo": 712,
+   "areaMkm2": 1.17,
+   "wornKmMedian": 2.93,
+   "thickKmMedian": 1.71,
+   "at": [
+    -59.7,
+    -123.8
+   ]
+  },
+  {
+   "eruptedMyrAgo": 722,
+   "areaMkm2": 0.85,
+   "wornKmMedian": 3.05,
+   "thickKmMedian": 1.72,
+   "at": [
+    2.7,
+    80.4
+   ]
+  },
+  {
+   "eruptedMyrAgo": 797,
+   "areaMkm2": 1.47,
+   "wornKmMedian": 3.18,
+   "thickKmMedian": 1.76,
+   "at": [
+    16.5,
+    -82.9
+   ]
+  },
+  {
+   "eruptedMyrAgo": 809,
+   "areaMkm2": 0.06,
+   "wornKmMedian": 3.66,
+   "thickKmMedian": 1.68,
+   "at": [
+    40,
+    -121.3
+   ]
+  },
+  {
+   "eruptedMyrAgo": 879,
+   "areaMkm2": 1.66,
+   "wornKmMedian": 3.99,
+   "thickKmMedian": 1.75,
+   "at": [
+    10.2,
+    -63.2
+   ]
+  },
+  {
+   "eruptedMyrAgo": 921,
+   "areaMkm2": 0.05,
+   "wornKmMedian": 3.92,
+   "thickKmMedian": 1.13,
+   "at": [
+    1,
+    -129.9
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1070,
+   "areaMkm2": 0.14,
+   "wornKmMedian": 4.34,
+   "thickKmMedian": 1.76,
+   "at": [
+    -14.2,
+    79.4
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1102,
+   "areaMkm2": 0.09,
+   "wornKmMedian": 4.28,
+   "thickKmMedian": 1.69,
+   "at": [
+    43.3,
+    -60.2
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1110,
+   "areaMkm2": 0.05,
+   "wornKmMedian": 4.43,
+   "thickKmMedian": 1.67,
+   "at": [
+    40.6,
+    -76
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1116,
+   "areaMkm2": 0.13,
+   "wornKmMedian": 4.97,
+   "thickKmMedian": 1.71,
+   "at": [
+    4.7,
+    -112.7
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1132,
+   "areaMkm2": 0.1,
+   "wornKmMedian": 4.97,
+   "thickKmMedian": 1.79,
+   "at": [
+    -2.7,
+    -52.4
+   ]
+  },
+  {
+   "eruptedMyrAgo": 1180,
+   "areaMkm2": 0.22,
+   "wornKmMedian": 5.18,
+   "thickKmMedian": 1.7,
+   "at": [
+    41.6,
+    -6.1
+   ]
+  }
+ ],
+ "lipLandPct": 12.3,
+ "plumes": {
+  "risen": 60,
+  "withHead": 54,
+  "died": 53,
+  "lifeMedianMyr": 160,
+  "lifeMaxMyr": 245,
+  "over200": 16,
+  "birthplace": {
+   "n": 60,
+   "onLandPct": 32,
+   "within500kmOfRidgePct": 23,
+   "degFromUpwellingMedian": 69,
+   "within45DegOfUpwellingPct": 27,
+   "beyond135DegPct": 12
+  }
+ },
+ "hotspotsToday": [
+  {
+   "name": "Thausubein",
+   "at": [
+    3.1,
+    7
+   ],
+   "ageMyr": 187,
+   "onLand": false,
+   "kmToRidge": 1201,
+   "plateCmYr": 5,
+   "trackCells": 70,
+   "trackKm": 3187,
+   "trackOldestMyr": 112,
+   "impliedCmYr": 4.4
+  },
+  {
+   "name": "Besa",
+   "at": [
+    8.9,
+    -45.6
+   ],
+   "ageMyr": 146,
+   "onLand": true,
+   "kmToRidge": 1201,
+   "plateCmYr": 3.4,
+   "trackCells": 55,
+   "trackKm": 3440,
+   "trackOldestMyr": 104,
+   "impliedCmYr": 3.2
+  },
+  {
+   "name": "Masheikeith",
+   "at": [
+    -13.3,
+    49.1
+   ],
+   "ageMyr": 128,
+   "onLand": false,
+   "kmToRidge": 901,
+   "plateCmYr": 1.6,
+   "trackCells": 68,
+   "trackKm": 3015,
+   "trackOldestMyr": 122,
+   "impliedCmYr": 2.7
+  },
+  {
+   "name": "Zuthan",
+   "at": [
+    -39,
+    54.9
+   ],
+   "ageMyr": 122,
+   "onLand": true,
+   "kmToRidge": 1501,
+   "plateCmYr": 2.6,
+   "trackCells": 84,
+   "trackKm": 4005,
+   "trackOldestMyr": 102,
+   "impliedCmYr": 3.9
+  },
+  {
+   "name": "Geige",
+   "at": [
+    -19.5,
+    -90.3
+   ],
+   "ageMyr": 95,
+   "onLand": false,
+   "kmToRidge": 500,
+   "plateCmYr": 1,
+   "trackCells": 17,
+   "trackKm": 2281,
+   "trackOldestMyr": 89,
+   "impliedCmYr": 2.5
+  },
+  {
+   "name": "Rushularn",
+   "at": [
+    20.1,
+    -36
+   ],
+   "ageMyr": 69,
+   "onLand": true,
+   "kmToRidge": 1101,
+   "plateCmYr": 3.8,
+   "trackCells": 45,
+   "trackKm": 2499,
+   "trackOldestMyr": 56,
+   "impliedCmYr": 4
+  },
+  {
+   "name": "Hadaim",
+   "at": [
+    -7.1,
+    -8.2
+   ],
+   "ageMyr": 41,
+   "onLand": false,
+   "kmToRidge": 1001,
+   "plateCmYr": 5,
+   "trackCells": 44,
+   "trackKm": 1843,
+   "trackOldestMyr": 36,
+   "impliedCmYr": 5.3
+  }
+ ],
+ "hotspotsBorn": [
+  {
+   "id": 0,
+   "name": "Thafai",
+   "t": 10,
+   "at": [
+    -30.9,
+    -107.8
+   ],
+   "kmToRidge": 8506,
+   "onLand": false,
+   "kmToLand": 9007,
+   "degFromUpwelling": 150,
+   "cycle": "assembled"
+  },
+  {
+   "id": 1,
+   "name": "Sugairak",
+   "t": 10,
+   "at": [
+    45.5,
+    64.6
+   ],
+   "kmToRidge": 801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 42,
+   "cycle": "assembled"
+  },
+  {
+   "id": 2,
+   "name": "Mozail",
+   "t": 10,
+   "at": [
+    -10.9,
+    -177.6
+   ],
+   "kmToRidge": 7305,
+   "onLand": false,
+   "kmToLand": 6405,
+   "degFromUpwelling": 126,
+   "cycle": "assembled"
+  },
+  {
+   "id": 3,
+   "name": "Shaira",
+   "t": 10,
+   "at": [
+    34,
+    79.1
+   ],
+   "kmToRidge": 0,
+   "onLand": false,
+   "kmToLand": 500,
+   "degFromUpwelling": 36,
+   "cycle": "assembled"
+  },
+  {
+   "id": 4,
+   "name": "Vauveth",
+   "t": 10,
+   "at": [
+    -25.7,
+    71.1
+   ],
+   "kmToRidge": 801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 33,
+   "cycle": "assembled"
+  },
+  {
+   "id": 5,
+   "name": "Gutheibaun",
+   "t": 10,
+   "at": [
+    -4.3,
+    54.8
+   ],
+   "kmToRidge": 701,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 9,
+   "cycle": "assembled"
+  },
+  {
+   "id": 6,
+   "name": "Hauhur",
+   "t": 20,
+   "at": [
+    -27.2,
+    -21.4
+   ],
+   "kmToRidge": 4403,
+   "onLand": false,
+   "kmToLand": 2902,
+   "degFromUpwelling": 81,
+   "cycle": "assembled"
+  },
+  {
+   "id": 7,
+   "name": "Khosor",
+   "t": 20,
+   "at": [
+    3,
+    87.5
+   ],
+   "kmToRidge": 1601,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 31,
+   "cycle": "assembled"
+  },
+  {
+   "id": 8,
+   "name": "Peileitak",
+   "t": 50,
+   "at": [
+    -40.7,
+    -56.4
+   ],
+   "kmToRidge": 5404,
+   "onLand": false,
+   "kmToLand": 4303,
+   "degFromUpwelling": 110,
+   "cycle": "assembled"
+  },
+  {
+   "id": 9,
+   "name": "Favein",
+   "t": 60,
+   "at": [
+    -65,
+    175.9
+   ],
+   "kmToRidge": 4003,
+   "onLand": false,
+   "kmToLand": 4503,
+   "degFromUpwelling": 106,
+   "cycle": "assembled"
+  },
+  {
+   "id": 10,
+   "name": "Daukosa",
+   "t": 70,
+   "at": [
+    -15.5,
+    4
+   ],
+   "kmToRidge": 801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 56,
+   "cycle": "assembled"
+  },
+  {
+   "id": 11,
+   "name": "Betola",
+   "t": 80,
+   "at": [
+    17.4,
+    93.1
+   ],
+   "kmToRidge": 1201,
+   "onLand": false,
+   "kmToLand": 1801,
+   "degFromUpwelling": 38,
+   "cycle": "assembled"
+  },
+  {
+   "id": 12,
+   "name": "Saruk",
+   "t": 90,
+   "at": [
+    43,
+    -26.1
+   ],
+   "kmToRidge": 801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 82,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 13,
+   "name": "Thaipoton",
+   "t": 90,
+   "at": [
+    39.9,
+    15.9
+   ],
+   "kmToRidge": 3202,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 51,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 14,
+   "name": "Theifam",
+   "t": 100,
+   "at": [
+    41.6,
+    42.3
+   ],
+   "kmToRidge": 2902,
+   "onLand": false,
+   "kmToLand": 600,
+   "degFromUpwelling": 39,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 15,
+   "name": "Thomern",
+   "t": 110,
+   "at": [
+    0,
+    40.9
+   ],
+   "kmToRidge": 0,
+   "onLand": false,
+   "kmToLand": 2302,
+   "degFromUpwelling": 16,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 16,
+   "name": "Khanar",
+   "t": 130,
+   "at": [
+    -79.8,
+    -23
+   ],
+   "kmToRidge": 200,
+   "onLand": false,
+   "kmToLand": 701,
+   "degFromUpwelling": 92,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 17,
+   "name": "Meideil",
+   "t": 130,
+   "at": [
+    -40,
+    129.5
+   ],
+   "kmToRidge": 100,
+   "onLand": false,
+   "kmToLand": 1301,
+   "degFromUpwelling": 80,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 18,
+   "name": "Lubushaun",
+   "t": 140,
+   "at": [
+    24.2,
+    119.2
+   ],
+   "kmToRidge": 2001,
+   "onLand": false,
+   "kmToLand": 1701,
+   "degFromUpwelling": 63,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 19,
+   "name": "Bihenir",
+   "t": 140,
+   "at": [
+    -28.7,
+    82.4
+   ],
+   "kmToRidge": 1901,
+   "onLand": false,
+   "kmToLand": 3803,
+   "degFromUpwelling": 42,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 20,
+   "name": "Gufunor",
+   "t": 150,
+   "at": [
+    -20,
+    -58.1
+   ],
+   "kmToRidge": 3202,
+   "onLand": false,
+   "kmToLand": 1801,
+   "degFromUpwelling": 115,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 21,
+   "name": "Reifa",
+   "t": 180,
+   "at": [
+    -20.1,
+    -101.5
+   ],
+   "kmToRidge": 2802,
+   "onLand": false,
+   "kmToLand": 3503,
+   "degFromUpwelling": 153,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 22,
+   "name": "Thameidin",
+   "t": 230,
+   "at": [
+    -29.1,
+    -9.5
+   ],
+   "kmToRidge": 1301,
+   "onLand": false,
+   "kmToLand": 600,
+   "degFromUpwelling": 71,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 23,
+   "name": "Sazai",
+   "t": 280,
+   "at": [
+    19.3,
+    -138.8
+   ],
+   "kmToRidge": 901,
+   "onLand": false,
+   "kmToLand": 500,
+   "degFromUpwelling": 152,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 24,
+   "name": "Bugeil",
+   "t": 330,
+   "at": [
+    31.7,
+    -116.4
+   ],
+   "kmToRidge": 1901,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 143,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 25,
+   "name": "Luraur",
+   "t": 360,
+   "at": [
+    53.3,
+    -101.5
+   ],
+   "kmToRidge": 300,
+   "onLand": false,
+   "kmToLand": 1701,
+   "degFromUpwelling": 119,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 26,
+   "name": "Khomailaul",
+   "t": 370,
+   "at": [
+    25.6,
+    11.1
+   ],
+   "kmToRidge": 1501,
+   "onLand": false,
+   "kmToLand": 2902,
+   "degFromUpwelling": 48,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 27,
+   "name": "Pikhu",
+   "t": 400,
+   "at": [
+    8,
+    159
+   ],
+   "kmToRidge": 300,
+   "onLand": false,
+   "kmToLand": 600,
+   "degFromUpwelling": 102,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 28,
+   "name": "Dames",
+   "t": 410,
+   "at": [
+    62.8,
+    67
+   ],
+   "kmToRidge": 1501,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 59,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 29,
+   "name": "Khoshaukheirn",
+   "t": 430,
+   "at": [
+    15.5,
+    -41.7
+   ],
+   "kmToRidge": 500,
+   "onLand": false,
+   "kmToLand": 400,
+   "degFromUpwelling": 97,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 30,
+   "name": "Rusaus",
+   "t": 440,
+   "at": [
+    -9.8,
+    102.1
+   ],
+   "kmToRidge": 500,
+   "onLand": false,
+   "kmToLand": 3102,
+   "degFromUpwelling": 48,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 31,
+   "name": "Tihausa",
+   "t": 470,
+   "at": [
+    -44.5,
+    96.8
+   ],
+   "kmToRidge": 2802,
+   "onLand": false,
+   "kmToLand": 300,
+   "degFromUpwelling": 61,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 32,
+   "name": "Vipobam",
+   "t": 480,
+   "at": [
+    -64.2,
+    64.6
+   ],
+   "kmToRidge": 1501,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 69,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 33,
+   "name": "Natam",
+   "t": 480,
+   "at": [
+    -15.8,
+    -82.9
+   ],
+   "kmToRidge": 400,
+   "onLand": false,
+   "kmToLand": 500,
+   "degFromUpwelling": 138,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 34,
+   "name": "Sikhan",
+   "t": 490,
+   "at": [
+    39.6,
+    114.2
+   ],
+   "kmToRidge": 801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 63,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 35,
+   "name": "Nasir",
+   "t": 500,
+   "at": [
+    -61.6,
+    -45.2
+   ],
+   "kmToRidge": 1301,
+   "onLand": false,
+   "kmToLand": 801,
+   "degFromUpwelling": 99,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 36,
+   "name": "Kakan",
+   "t": 500,
+   "at": [
+    6.3,
+    0.2
+   ],
+   "kmToRidge": 1401,
+   "onLand": false,
+   "kmToLand": 2302,
+   "degFromUpwelling": 56,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 37,
+   "name": "Faudas",
+   "t": 510,
+   "at": [
+    55,
+    165.9
+   ],
+   "kmToRidge": 1101,
+   "onLand": false,
+   "kmToLand": 1101,
+   "degFromUpwelling": 97,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 38,
+   "name": "Hatheik",
+   "t": 570,
+   "at": [
+    -17.2,
+    166.1
+   ],
+   "kmToRidge": 1401,
+   "onLand": false,
+   "kmToLand": 1301,
+   "degFromUpwelling": 110,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 39,
+   "name": "Galaul",
+   "t": 570,
+   "at": [
+    -39.7,
+    25.1
+   ],
+   "kmToRidge": 500,
+   "onLand": false,
+   "kmToLand": 901,
+   "degFromUpwelling": 53,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 40,
+   "name": "Zuthikok",
+   "t": 630,
+   "at": [
+    -37.8,
+    88.3
+   ],
+   "kmToRidge": 0,
+   "onLand": false,
+   "kmToLand": 400,
+   "degFromUpwelling": 52,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 41,
+   "name": "Tikaham",
+   "t": 660,
+   "at": [
+    42.6,
+    -74.9
+   ],
+   "kmToRidge": 3102,
+   "onLand": false,
+   "kmToLand": 1401,
+   "degFromUpwelling": 116,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 42,
+   "name": "Guli",
+   "t": 670,
+   "at": [
+    14.6,
+    -76.7
+   ],
+   "kmToRidge": 2102,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 130,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 43,
+   "name": "Kaihaur",
+   "t": 670,
+   "at": [
+    63.6,
+    41.3
+   ],
+   "kmToRidge": 1001,
+   "onLand": false,
+   "kmToLand": 2102,
+   "degFromUpwelling": 60,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 44,
+   "name": "Vanom",
+   "t": 710,
+   "at": [
+    -1,
+    67.9
+   ],
+   "kmToRidge": 2702,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 13,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 45,
+   "name": "Gefo",
+   "t": 780,
+   "at": [
+    3.3,
+    -91.6
+   ],
+   "kmToRidge": 400,
+   "onLand": false,
+   "kmToLand": 701,
+   "degFromUpwelling": 147,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 46,
+   "name": "Shozauk",
+   "t": 840,
+   "at": [
+    -15.7,
+    -52.3
+   ],
+   "kmToRidge": 1801,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 109,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 47,
+   "name": "Fapos",
+   "t": 910,
+   "at": [
+    -65.2,
+    134.1
+   ],
+   "kmToRidge": 1201,
+   "onLand": false,
+   "kmToLand": 1301,
+   "degFromUpwelling": 89,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 48,
+   "name": "Faunen",
+   "t": 910,
+   "at": [
+    -6.1,
+    -98
+   ],
+   "kmToRidge": 701,
+   "onLand": false,
+   "kmToLand": 600,
+   "degFromUpwelling": 154,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 49,
+   "name": "Zeihauneth",
+   "t": 930,
+   "at": [
+    -19.2,
+    1.8
+   ],
+   "kmToRidge": 1301,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 59,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 50,
+   "name": "Zakorn",
+   "t": 940,
+   "at": [
+    0,
+    59.8
+   ],
+   "kmToRidge": 300,
+   "onLand": false,
+   "kmToLand": 1401,
+   "degFromUpwelling": 6,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 51,
+   "name": "Feibaufaurn",
+   "t": 990,
+   "at": [
+    3.2,
+    -31.1
+   ],
+   "kmToRidge": 1001,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 26,
+   "cycle": "assembled"
+  },
+  {
+   "id": 52,
+   "name": "Thausubein",
+   "t": 1020,
+   "at": [
+    3.1,
+    7
+   ],
+   "kmToRidge": 1201,
+   "onLand": false,
+   "kmToLand": 600,
+   "degFromUpwelling": 55,
+   "cycle": "assembled"
+  },
+  {
+   "id": 53,
+   "name": "Naubei",
+   "t": 1040,
+   "at": [
+    1.4,
+    47.1
+   ],
+   "kmToRidge": 901,
+   "onLand": false,
+   "kmToLand": 200,
+   "degFromUpwelling": 91,
+   "cycle": "assembled"
+  },
+  {
+   "id": 54,
+   "name": "Besa",
+   "t": 1060,
+   "at": [
+    8.9,
+    -45.6
+   ],
+   "kmToRidge": 2402,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 29,
+   "cycle": "assembled"
+  },
+  {
+   "id": 55,
+   "name": "Masheikeith",
+   "t": 1080,
+   "at": [
+    -13.3,
+    49.1
+   ],
+   "kmToRidge": 1301,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 88,
+   "cycle": "assembled"
+  },
+  {
+   "id": 56,
+   "name": "Zuthan",
+   "t": 1080,
+   "at": [
+    -39,
+    54.9
+   ],
+   "kmToRidge": 1101,
+   "onLand": false,
+   "kmToLand": 100,
+   "degFromUpwelling": 84,
+   "cycle": "assembled"
+  },
+  {
+   "id": 57,
+   "name": "Geige",
+   "t": 1110,
+   "at": [
+    -19.5,
+    -90.3
+   ],
+   "kmToRidge": 0,
+   "onLand": false,
+   "kmToLand": 400,
+   "degFromUpwelling": 44,
+   "cycle": "assembled"
+  },
+  {
+   "id": 58,
+   "name": "Rushularn",
+   "t": 1140,
+   "at": [
+    20.1,
+    -36
+   ],
+   "kmToRidge": 1501,
+   "onLand": false,
+   "kmToLand": 1101,
+   "degFromUpwelling": 40,
+   "cycle": "dispersed"
+  },
+  {
+   "id": 59,
+   "name": "Hadaim",
+   "t": 1160,
+   "at": [
+    -7.1,
+    -8.2
+   ],
+   "kmToRidge": 1101,
+   "onLand": true,
+   "kmToLand": 0,
+   "degFromUpwelling": 37,
+   "cycle": "dispersed"
+  }
+ ]
+}
