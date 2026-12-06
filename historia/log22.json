@@ -1,0 +1,2263 @@
+{
+ "seed": "9001",
+ "hotspots": {
+  "paceRangeKm": [
+   102,
+   504
+  ],
+  "rows": [
+   {
+    "name": "Thausubein",
+    "at": [
+     3.1,
+     7
+    ],
+    "ageMyr": 187,
+    "plateCmYr": 5,
+    "paceKm": 504,
+    "onLand": false,
+    "kmToRidge": 1201,
+    "overKm2": 18099,
+    "overContinent": false,
+    "chainIslands": 4,
+    "chainKm2": 15340,
+    "chainKm": 3067,
+    "trackCells": 70,
+    "classWorld": "rápida",
+    "classVideo": "rápida",
+    "videoExpects": "ilha pequena, sem cadeia"
+   },
+   {
+    "name": "Besa",
+    "at": [
+     8.9,
+     -45.6
+    ],
+    "ageMyr": 146,
+    "plateCmYr": 3.4,
+    "paceKm": 338,
+    "onLand": true,
+    "kmToRidge": 1201,
+    "overKm2": 0,
+    "overContinent": true,
+    "chainIslands": 0,
+    "chainKm2": 0,
+    "chainKm": 0,
+    "trackCells": 55,
+    "classWorld": "média",
+    "classVideo": "média",
+    "videoExpects": "intermediário"
+   },
+   {
+    "name": "Masheikeith",
+    "at": [
+     -13.3,
+     49.1
+    ],
+    "ageMyr": 128,
+    "plateCmYr": 1.6,
+    "paceKm": 159,
+    "onLand": false,
+    "kmToRidge": 901,
+    "overKm2": 13829,
+    "overContinent": false,
+    "chainIslands": 3,
+    "chainKm2": 11463,
+    "chainKm": 800,
+    "trackCells": 68,
+    "classWorld": "lenta",
+    "classVideo": "lenta",
+    "videoExpects": "ilha grande + cadeia longa (4–6 ilhas)"
+   },
+   {
+    "name": "Zuthan",
+    "at": [
+     -39,
+     54.9
+    ],
+    "ageMyr": 122,
+    "plateCmYr": 2.6,
+    "paceKm": 261,
+    "onLand": true,
+    "kmToRidge": 1501,
+    "overKm2": 222,
+    "overContinent": true,
+    "chainIslands": 6,
+    "chainKm2": 50801,
+    "chainKm": 2639,
+    "trackCells": 84,
+    "classWorld": "média",
+    "classVideo": "lenta",
+    "videoExpects": "ilha grande + cadeia longa (4–6 ilhas)"
+   },
+   {
+    "name": "Geige",
+    "at": [
+     -19.5,
+     -90.3
+    ],
+    "ageMyr": 95,
+    "plateCmYr": 1,
+    "paceKm": 102,
+    "onLand": false,
+    "kmToRidge": 500,
+    "overKm2": 47777,
+    "overContinent": false,
+    "chainIslands": 4,
+    "chainKm2": 5407,
+    "chainKm": 2273,
+    "trackCells": 17,
+    "classWorld": "lenta",
+    "classVideo": "lenta",
+    "videoExpects": "ilha grande + cadeia longa (4–6 ilhas)"
+   },
+   {
+    "name": "Rushularn",
+    "at": [
+     20.1,
+     -36
+    ],
+    "ageMyr": 69,
+    "plateCmYr": 3.8,
+    "paceKm": 382,
+    "onLand": true,
+    "kmToRidge": 1101,
+    "overKm2": 0,
+    "overContinent": true,
+    "chainIslands": 0,
+    "chainKm2": 0,
+    "chainKm": 0,
+    "trackCells": 45,
+    "classWorld": "rápida",
+    "classVideo": "média",
+    "videoExpects": "intermediário"
+   },
+   {
+    "name": "Hadaim",
+    "at": [
+     -7.1,
+     -8.2
+    ],
+    "ageMyr": 41,
+    "plateCmYr": 5,
+    "paceKm": 501,
+    "onLand": false,
+    "kmToRidge": 1001,
+    "overKm2": 38455,
+    "overContinent": false,
+    "chainIslands": 2,
+    "chainKm2": 24534,
+    "chainKm": 881,
+    "trackCells": 44,
+    "classWorld": "rápida",
+    "classVideo": "rápida",
+    "videoExpects": "ilha pequena, sem cadeia"
+   }
+  ]
+ },
+ "arcs": {
+  "arcs": 33,
+  "crustMkm2": 41.8,
+  "landMkm2": 10.1,
+  "withTrench": 23,
+  "rhoAreaVsLengthTimesAge": 0.73,
+  "rhoWidthVsAge": 0.64,
+  "zones": {
+   "ante": 176,
+   "principal": 227,
+   "retro": 494
+  },
+  "rows": [
+   {
+    "arc": "A12",
+    "at": [
+     31,
+     41
+    ],
+    "crustKm2": 12560024,
+    "trenchKm": 10508,
+    "spanKm": 7227,
+    "oldestMyr": 1120,
+    "medianAgeMyr": 384,
+    "widthKm": 1195,
+    "landKm2": 3162777,
+    "landPct": 25,
+    "islands": 211,
+    "biggestIslandKm2": 271474,
+    "zones": {
+     "ante": 50,
+     "principal": 83,
+     "retro": 78
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A33",
+    "at": [
+     -10.5,
+     119.5
+    ],
+    "crustKm2": 11297646,
+    "trenchKm": 2802,
+    "spanKm": 7066,
+    "oldestMyr": 868,
+    "medianAgeMyr": 271,
+    "widthKm": 4032,
+    "landKm2": 2363066,
+    "landPct": 21,
+    "islands": 150,
+    "biggestIslandKm2": 387757,
+    "zones": {
+     "ante": 15,
+     "principal": 21,
+     "retro": 114
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A1",
+    "at": [
+     49.5,
+     169.5
+    ],
+    "crustKm2": 7803791,
+    "trenchKm": 3002,
+    "spanKm": 9643,
+    "oldestMyr": 633,
+    "medianAgeMyr": 249,
+    "widthKm": 2599,
+    "landKm2": 1346809,
+    "landPct": 17,
+    "islands": 216,
+    "biggestIslandKm2": 488494,
+    "zones": {
+     "ante": 13,
+     "principal": 23,
+     "retro": 180
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A27",
+    "at": [
+     16.6,
+     -170.5
+    ],
+    "crustKm2": 2626766,
+    "trenchKm": 4503,
+    "spanKm": 3235,
+    "oldestMyr": 141,
+    "medianAgeMyr": 30,
+    "widthKm": 583,
+    "landKm2": 685881,
+    "landPct": 26,
+    "islands": 79,
+    "biggestIslandKm2": 392161,
+    "zones": {
+     "ante": 18,
+     "principal": 22,
+     "retro": 39
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A48",
+    "at": [
+     -15.6,
+     177.8
+    ],
+    "crustKm2": 2154969,
+    "trenchKm": 2602,
+    "spanKm": 4690,
+    "oldestMyr": 113,
+    "medianAgeMyr": 62,
+    "widthKm": 828,
+    "landKm2": 527811,
+    "landPct": 24,
+    "islands": 46,
+    "biggestIslandKm2": 223434,
+    "zones": {
+     "ante": 7,
+     "principal": 25,
+     "retro": 14
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A2",
+    "at": [
+     69.3,
+     -85.7
+    ],
+    "crustKm2": 777829,
+    "trenchKm": 0,
+    "spanKm": 1633,
+    "oldestMyr": 413,
+    "medianAgeMyr": 368,
+    "widthKm": null,
+    "landKm2": 439296,
+    "landPct": 56,
+    "islands": 19,
+    "biggestIslandKm2": 14900,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 19
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A65",
+    "at": [
+     -23.8,
+     -160.8
+    ],
+    "crustKm2": 650316,
+    "trenchKm": 1601,
+    "spanKm": 1452,
+    "oldestMyr": 185,
+    "medianAgeMyr": 128,
+    "widthKm": 406,
+    "landKm2": 110652,
+    "landPct": 17,
+    "islands": 19,
+    "biggestIslandKm2": 77330,
+    "zones": {
+     "ante": 5,
+     "principal": 9,
+     "retro": 5
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A83",
+    "at": [
+     -41.6,
+     162.2
+    ],
+    "crustKm2": 599311,
+    "trenchKm": 200,
+    "spanKm": 1782,
+    "oldestMyr": 329,
+    "medianAgeMyr": 42,
+    "widthKm": 2994,
+    "landKm2": 251988,
+    "landPct": 42,
+    "islands": 16,
+    "biggestIslandKm2": 227005,
+    "zones": {
+     "ante": 0,
+     "principal": 3,
+     "retro": 13
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A9",
+    "at": [
+     50.8,
+     -7.7
+    ],
+    "crustKm2": 535554,
+    "trenchKm": 1701,
+    "spanKm": 1224,
+    "oldestMyr": 853,
+    "medianAgeMyr": 601,
+    "widthKm": 315,
+    "landKm2": 478206,
+    "landPct": 89,
+    "islands": 5,
+    "biggestIslandKm2": 7001,
+    "zones": {
+     "ante": 5,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A57",
+    "at": [
+     -16.1,
+     -131.4
+    ],
+    "crustKm2": 459047,
+    "trenchKm": 2102,
+    "spanKm": 1323,
+    "oldestMyr": 685,
+    "medianAgeMyr": 22,
+    "widthKm": 218,
+    "landKm2": 95182,
+    "landPct": 21,
+    "islands": 22,
+    "biggestIslandKm2": 7955,
+    "zones": {
+     "ante": 10,
+     "principal": 11,
+     "retro": 1
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A43",
+    "at": [
+     8.1,
+     -145.5
+    ],
+    "crustKm2": 344285,
+    "trenchKm": 1001,
+    "spanKm": 1591,
+    "oldestMyr": 59,
+    "medianAgeMyr": 51,
+    "widthKm": 344,
+    "landKm2": 34101,
+    "landPct": 10,
+    "islands": 25,
+    "biggestIslandKm2": 13391,
+    "zones": {
+     "ante": 9,
+     "principal": 10,
+     "retro": 6
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A19",
+    "at": [
+     44.3,
+     45.1
+    ],
+    "crustKm2": 153016,
+    "trenchKm": 1601,
+    "spanKm": 573,
+    "oldestMyr": 43,
+    "medianAgeMyr": 15,
+    "widthKm": 96,
+    "landKm2": 3814,
+    "landPct": 2,
+    "islands": 7,
+    "biggestIslandKm2": 1322,
+    "zones": {
+     "ante": 5,
+     "principal": 2,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A71",
+    "at": [
+     -29,
+     -167.9
+    ],
+    "crustKm2": 153016,
+    "trenchKm": 0,
+    "spanKm": 632,
+    "oldestMyr": 157,
+    "medianAgeMyr": 32,
+    "widthKm": null,
+    "landKm2": 25005,
+    "landPct": 16,
+    "islands": 6,
+    "biggestIslandKm2": 19256,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 6
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A17",
+    "at": [
+     47.1,
+     -130.3
+    ],
+    "crustKm2": 140264,
+    "trenchKm": 0,
+    "spanKm": 843,
+    "oldestMyr": 645,
+    "medianAgeMyr": 373,
+    "widthKm": null,
+    "landKm2": 115534,
+    "landPct": 82,
+    "islands": 0,
+    "biggestIslandKm2": 0,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A24",
+    "at": [
+     30.1,
+     15.1
+    ],
+    "crustKm2": 140264,
+    "trenchKm": 701,
+    "spanKm": 556,
+    "oldestMyr": 209,
+    "medianAgeMyr": 102,
+    "widthKm": 200,
+    "landKm2": 123169,
+    "landPct": 88,
+    "islands": 0,
+    "biggestIslandKm2": 0,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A50",
+    "at": [
+     -6.1,
+     -163.1
+    ],
+    "crustKm2": 127513,
+    "trenchKm": 1101,
+    "spanKm": 577,
+    "oldestMyr": 165,
+    "medianAgeMyr": 149,
+    "widthKm": 116,
+    "landKm2": 41965,
+    "landPct": 33,
+    "islands": 15,
+    "biggestIslandKm2": 16374,
+    "zones": {
+     "ante": 13,
+     "principal": 2,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A94",
+    "at": [
+     -44.8,
+     -89.1
+    ],
+    "crustKm2": 127513,
+    "trenchKm": 901,
+    "spanKm": 644,
+    "oldestMyr": 47,
+    "medianAgeMyr": 34,
+    "widthKm": 142,
+    "landKm2": 66748,
+    "landPct": 52,
+    "islands": 9,
+    "biggestIslandKm2": 3441,
+    "zones": {
+     "ante": 8,
+     "principal": 1,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A67",
+    "at": [
+     -19.9,
+     32.8
+    ],
+    "crustKm2": 114762,
+    "trenchKm": 0,
+    "spanKm": 651,
+    "oldestMyr": 133,
+    "medianAgeMyr": 62,
+    "widthKm": null,
+    "landKm2": 20411,
+    "landPct": 18,
+    "islands": 5,
+    "biggestIslandKm2": 539,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 5
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A41",
+    "at": [
+     9.9,
+     74
+    ],
+    "crustKm2": 102010,
+    "trenchKm": 801,
+    "spanKm": 641,
+    "oldestMyr": 173,
+    "medianAgeMyr": 161,
+    "widthKm": 127,
+    "landKm2": 67158,
+    "landPct": 66,
+    "islands": 0,
+    "biggestIslandKm2": 0,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A70",
+    "at": [
+     -23.1,
+     -135.8
+    ],
+    "crustKm2": 89259,
+    "trenchKm": 701,
+    "spanKm": 393,
+    "oldestMyr": 141,
+    "medianAgeMyr": 120,
+    "widthKm": 127,
+    "landKm2": 12677,
+    "landPct": 14,
+    "islands": 4,
+    "biggestIslandKm2": 4787,
+    "zones": {
+     "ante": 2,
+     "principal": 2,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A87",
+    "at": [
+     -41.1,
+     -65.6
+    ],
+    "crustKm2": 89259,
+    "trenchKm": 1001,
+    "spanKm": 471,
+    "oldestMyr": 19,
+    "medianAgeMyr": 11,
+    "widthKm": 89,
+    "landKm2": 6288,
+    "landPct": 7,
+    "islands": 6,
+    "biggestIslandKm2": 1460,
+    "zones": {
+     "ante": 2,
+     "principal": 4,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A28",
+    "at": [
+     26.2,
+     178.2
+    ],
+    "crustKm2": 76508,
+    "trenchKm": 100,
+    "spanKm": 407,
+    "oldestMyr": 173,
+    "medianAgeMyr": 137,
+    "widthKm": 765,
+    "landKm2": 510,
+    "landPct": 1,
+    "islands": 1,
+    "biggestIslandKm2": 255,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 1
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A30",
+    "at": [
+     20.8,
+     -149.3
+    ],
+    "crustKm2": 76508,
+    "trenchKm": 0,
+    "spanKm": 353,
+    "oldestMyr": 589,
+    "medianAgeMyr": 581,
+    "widthKm": null,
+    "landKm2": 1072,
+    "landPct": 1,
+    "islands": 3,
+    "biggestIslandKm2": 268,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 3
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A66",
+    "at": [
+     -20.2,
+     160.6
+    ],
+    "crustKm2": 76508,
+    "trenchKm": 0,
+    "spanKm": 378,
+    "oldestMyr": 59,
+    "medianAgeMyr": 55,
+    "widthKm": null,
+    "landKm2": 3321,
+    "landPct": 4,
+    "islands": 1,
+    "biggestIslandKm2": 2690,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 1
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A73",
+    "at": [
+     -32.5,
+     92.1
+    ],
+    "crustKm2": 76508,
+    "trenchKm": 0,
+    "spanKm": 538,
+    "oldestMyr": 281,
+    "medianAgeMyr": 245,
+    "widthKm": null,
+    "landKm2": 47039,
+    "landPct": 61,
+    "islands": 0,
+    "biggestIslandKm2": 0,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A92",
+    "at": [
+     -41.1,
+     -72.7
+    ],
+    "crustKm2": 76508,
+    "trenchKm": 1001,
+    "spanKm": 443,
+    "oldestMyr": 11,
+    "medianAgeMyr": 11,
+    "widthKm": 76,
+    "landKm2": 7426,
+    "landPct": 10,
+    "islands": 2,
+    "biggestIslandKm2": 6555,
+    "zones": {
+     "ante": 0,
+     "principal": 2,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A61",
+    "at": [
+     -16.1,
+     -151.3
+    ],
+    "crustKm2": 63756,
+    "trenchKm": 0,
+    "spanKm": 339,
+    "oldestMyr": 113,
+    "medianAgeMyr": 22,
+    "widthKm": null,
+    "landKm2": 5062,
+    "landPct": 8,
+    "islands": 6,
+    "biggestIslandKm2": 2757,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 6
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A89",
+    "at": [
+     -41,
+     178.3
+    ],
+    "crustKm2": 63756,
+    "trenchKm": 1001,
+    "spanKm": 252,
+    "oldestMyr": 19,
+    "medianAgeMyr": 19,
+    "widthKm": 64,
+    "landKm2": 6851,
+    "landPct": 11,
+    "islands": 6,
+    "biggestIslandKm2": 3895,
+    "zones": {
+     "ante": 6,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A100",
+    "at": [
+     -50.1,
+     -171.8
+    ],
+    "crustKm2": 63756,
+    "trenchKm": 801,
+    "spanKm": 403,
+    "oldestMyr": 51,
+    "medianAgeMyr": 34,
+    "widthKm": 80,
+    "landKm2": 4657,
+    "landPct": 7,
+    "islands": 7,
+    "biggestIslandKm2": 1700,
+    "zones": {
+     "ante": 5,
+     "principal": 2,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A101",
+    "at": [
+     -50.9,
+     -77.3
+    ],
+    "crustKm2": 63756,
+    "trenchKm": 600,
+    "spanKm": 255,
+    "oldestMyr": 7,
+    "medianAgeMyr": 7,
+    "widthKm": 106,
+    "landKm2": 3329,
+    "landPct": 5,
+    "islands": 5,
+    "biggestIslandKm2": 1533,
+    "zones": {
+     "ante": 0,
+     "principal": 5,
+     "retro": 0
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A32",
+    "at": [
+     17.6,
+     -180
+    ],
+    "crustKm2": 51005,
+    "trenchKm": 0,
+    "spanKm": 220,
+    "oldestMyr": 105,
+    "medianAgeMyr": 105,
+    "widthKm": null,
+    "landKm2": 1537,
+    "landPct": 3,
+    "islands": 1,
+    "biggestIslandKm2": 1626,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 1
+    },
+    "touchesContinent": false
+   },
+   {
+    "arc": "A60",
+    "at": [
+     -16.6,
+     -138.9
+    ],
+    "crustKm2": 51005,
+    "trenchKm": 0,
+    "spanKm": 386,
+    "oldestMyr": 141,
+    "medianAgeMyr": 133,
+    "widthKm": null,
+    "landKm2": 41735,
+    "landPct": 82,
+    "islands": 2,
+    "biggestIslandKm2": 76264,
+    "zones": {
+     "ante": 0,
+     "principal": 0,
+     "retro": 2
+    },
+    "touchesContinent": true
+   },
+   {
+    "arc": "A76",
+    "at": [
+     -36.4,
+     82.4
+    ],
+    "crustKm2": 51005,
+    "trenchKm": 1301,
+    "spanKm": 382,
+    "oldestMyr": 281,
+    "medianAgeMyr": 281,
+    "widthKm": 39,
+    "landKm2": 3767,
+    "landPct": 7,
+    "islands": 3,
+    "biggestIslandKm2": 2076,
+    "zones": {
+     "ante": 3,
+     "principal": 0,
+     "retro": 0
+    },
+    "touchesContinent": false
+   }
+  ]
+ },
+ "ridgeSubduction": [
+  {
+   "at": [
+    41.5,
+    42.5
+   ],
+   "km": 701,
+   "islandKm2Within500": 180215,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -38.2,
+    -80.9
+   ],
+   "km": 701,
+   "islandKm2Within500": 8265,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -39.7,
+    85.2
+   ],
+   "km": 701,
+   "islandKm2Within500": 5514,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -43.2,
+    -90.9
+   ],
+   "km": 701,
+   "islandKm2Within500": 12519,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -75.5,
+    178.4
+   ],
+   "km": 701,
+   "islandKm2Within500": 691,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    54.2,
+    48.6
+   ],
+   "km": 600,
+   "islandKm2Within500": 7144,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    44.3,
+    50.7
+   ],
+   "km": 600,
+   "islandKm2Within500": 183416,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    33.2,
+    -169.4
+   ],
+   "km": 600,
+   "islandKm2Within500": 30472,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    31,
+    60.1
+   ],
+   "km": 500,
+   "islandKm2Within500": 351646,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    16.5,
+    143
+   ],
+   "km": 500,
+   "islandKm2Within500": 36962,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    12.7,
+    73.8
+   ],
+   "km": 500,
+   "islandKm2Within500": 276484,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -9.9,
+    82.5
+   ],
+   "km": 500,
+   "islandKm2Within500": 379,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    55.6,
+    2.6
+   ],
+   "km": 400,
+   "islandKm2Within500": 657,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    47.8,
+    46.6
+   ],
+   "km": 400,
+   "islandKm2Within500": 7092,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    27.3,
+    20.4
+   ],
+   "km": 400,
+   "islandKm2Within500": 80597,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    5.5,
+    84.8
+   ],
+   "km": 400,
+   "islandKm2Within500": 2565,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    4.4,
+    -167.8
+   ],
+   "km": 400,
+   "islandKm2Within500": 428814,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -10.2,
+    -128.5
+   ],
+   "km": 400,
+   "islandKm2Within500": 12598,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -40,
+    -68.6
+   ],
+   "km": 400,
+   "islandKm2Within500": 49849,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    58.9,
+    46.6
+   ],
+   "km": 300,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    40.4,
+    -27
+   ],
+   "km": 300,
+   "islandKm2Within500": 4441,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    30.1,
+    18.4
+   ],
+   "km": 300,
+   "islandKm2Within500": 76227,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    28.5,
+    -46.4
+   ],
+   "km": 300,
+   "islandKm2Within500": 175,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    24.1,
+    141.1
+   ],
+   "km": 300,
+   "islandKm2Within500": 32110,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    23.3,
+    66.2
+   ],
+   "km": 300,
+   "islandKm2Within500": 562098,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    22.8,
+    25.9
+   ],
+   "km": 300,
+   "islandKm2Within500": 33473,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    16.4,
+    41
+   ],
+   "km": 300,
+   "islandKm2Within500": 146379,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    10,
+    121.2
+   ],
+   "km": 300,
+   "islandKm2Within500": 38911,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    6.5,
+    -170.4
+   ],
+   "km": 300,
+   "islandKm2Within500": 435271,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -0.2,
+    -134.7
+   ],
+   "km": 300,
+   "islandKm2Within500": 3627,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -12.9,
+    -124.7
+   ],
+   "km": 300,
+   "islandKm2Within500": 16466,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -35,
+    81.4
+   ],
+   "km": 300,
+   "islandKm2Within500": 35524,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -38.6,
+    -72.1
+   ],
+   "km": 300,
+   "islandKm2Within500": 20806,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -39.2,
+    79.3
+   ],
+   "km": 300,
+   "islandKm2Within500": 6890,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -43.2,
+    -179.2
+   ],
+   "km": 300,
+   "islandKm2Within500": 12604,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -43.8,
+    -97.2
+   ],
+   "km": 300,
+   "islandKm2Within500": 3584,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -48.9,
+    -103
+   ],
+   "km": 300,
+   "islandKm2Within500": 249,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -69.7,
+    51.5
+   ],
+   "km": 300,
+   "islandKm2Within500": 1183,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    56,
+    -3.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 387,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    54.1,
+    9.7
+   ],
+   "km": 200,
+   "islandKm2Within500": 609,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    48,
+    7.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    43.5,
+    -25.2
+   ],
+   "km": 200,
+   "islandKm2Within500": 6703,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    39.8,
+    172.7
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    39.6,
+    -48.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 6073,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    38.3,
+    171.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    35.9,
+    59.6
+   ],
+   "km": 200,
+   "islandKm2Within500": 437113,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    27.1,
+    -176.9
+   ],
+   "km": 200,
+   "islandKm2Within500": 17135,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    24.8,
+    -47.4
+   ],
+   "km": 200,
+   "islandKm2Within500": 175,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    21.9,
+    -51.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 1883,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    22,
+    138.4
+   ],
+   "km": 200,
+   "islandKm2Within500": 15893,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    19.2,
+    140.1
+   ],
+   "km": 200,
+   "islandKm2Within500": 27530,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    18.7,
+    113.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 34049,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    17.9,
+    145.9
+   ],
+   "km": 200,
+   "islandKm2Within500": 54844,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    16.8,
+    74.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 276051,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    15.5,
+    39.1
+   ],
+   "km": 200,
+   "islandKm2Within500": 138537,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    13.6,
+    132.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 52042,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    12.3,
+    123.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 77070,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    10.9,
+    178.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 403759,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    4.5,
+    -150.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 28770,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    2.4,
+    -135.5
+   ],
+   "km": 200,
+   "islandKm2Within500": 3627,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -2.7,
+    84
+   ],
+   "km": 200,
+   "islandKm2Within500": 1906,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -8.3,
+    -161.3
+   ],
+   "km": 200,
+   "islandKm2Within500": 63706,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -9.4,
+    -163.6
+   ],
+   "km": 200,
+   "islandKm2Within500": 63700,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -39.8,
+    176
+   ],
+   "km": 200,
+   "islandKm2Within500": 15128,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -41.9,
+    175.4
+   ],
+   "km": 200,
+   "islandKm2Within500": 17450,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -45.7,
+    -155.1
+   ],
+   "km": 200,
+   "islandKm2Within500": 25568,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -46.8,
+    -106.6
+   ],
+   "km": 200,
+   "islandKm2Within500": 249,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -47.1,
+    -172.8
+   ],
+   "km": 200,
+   "islandKm2Within500": 10326,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -47.8,
+    -159.8
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -48.9,
+    -168.9
+   ],
+   "km": 200,
+   "islandKm2Within500": 22469,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -51.1,
+    173.2
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -53.1,
+    -169
+   ],
+   "km": 200,
+   "islandKm2Within500": 17710,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -53.6,
+    -173.6
+   ],
+   "km": 200,
+   "islandKm2Within500": 17365,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -57.9,
+    43.9
+   ],
+   "km": 200,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    61.3,
+    -61.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 12000,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    60.6,
+    -54.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 10830,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    56,
+    -40.8
+   ],
+   "km": 100,
+   "islandKm2Within500": 179,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    52.6,
+    44.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 7144,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    38,
+    168.8
+   ],
+   "km": 100,
+   "islandKm2Within500": 697,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    34.2,
+    20.2
+   ],
+   "km": 100,
+   "islandKm2Within500": 153652,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    34.3,
+    23.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 179700,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    32,
+    65
+   ],
+   "km": 100,
+   "islandKm2Within500": 354170,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    32.4,
+    169.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 3308,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    30.7,
+    55.8
+   ],
+   "km": 100,
+   "islandKm2Within500": 296131,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    29.3,
+    54.6
+   ],
+   "km": 100,
+   "islandKm2Within500": 310529,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    28.7,
+    63.2
+   ],
+   "km": 100,
+   "islandKm2Within500": 376581,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    28.2,
+    169.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 19005,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    27.5,
+    56
+   ],
+   "km": 100,
+   "islandKm2Within500": 307398,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    27.5,
+    58.8
+   ],
+   "km": 100,
+   "islandKm2Within500": 286053,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    25.6,
+    25.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 90815,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    25.1,
+    -172.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 109125,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    23.6,
+    35.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 162253,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    23.2,
+    69.2
+   ],
+   "km": 100,
+   "islandKm2Within500": 553937,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    19.1,
+    31.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 83078,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    18.9,
+    -52.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 2507,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    18.4,
+    33.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 188681,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    16.5,
+    -59.3
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    14.9,
+    105.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 20387,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    14.3,
+    -175.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 410843,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    12.6,
+    176
+   ],
+   "km": 100,
+   "islandKm2Within500": 10181,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    10.5,
+    62.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 3959,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    9.7,
+    -160.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    8.6,
+    119.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 38621,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    8,
+    100.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    7.8,
+    99
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    6.8,
+    -158.6
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    4.5,
+    83.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 2565,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    3.7,
+    132.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 39680,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    1.9,
+    140.3
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -5.1,
+    -170.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 1797,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -5.1,
+    82.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 2095,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -7.3,
+    32.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -8.3,
+    179.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 234784,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -10.5,
+    33.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -11.6,
+    -168.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 1892,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -12.2,
+    -172
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -12.4,
+    -121.3
+   ],
+   "km": 100,
+   "islandKm2Within500": 4092,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -12.4,
+    -179
+   ],
+   "km": 100,
+   "islandKm2Within500": 378069,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -16.2,
+    -162.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 106173,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -21.3,
+    -111.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 636,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -21.3,
+    153.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 30396,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -24.7,
+    -7.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -28.3,
+    -11.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -32.2,
+    -106.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -34.3,
+    -172.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 60778,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -35.6,
+    77.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 5789,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -36.3,
+    84.3
+   ],
+   "km": 100,
+   "islandKm2Within500": 35524,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -39,
+    -179.9
+   ],
+   "km": 100,
+   "islandKm2Within500": 10598,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -42.6,
+    -79
+   ],
+   "km": 100,
+   "islandKm2Within500": 21133,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -43.2,
+    -168.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -44,
+    -86.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 9069,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -44.5,
+    -176.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 4145,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -45.1,
+    -152.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 25568,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -52.9,
+    149.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -53.4,
+    -77.3
+   ],
+   "km": 100,
+   "islandKm2Within500": 7544,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -53.7,
+    170.5
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": false
+  },
+  {
+   "at": [
+    -55.1,
+    145.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -55.7,
+    38.1
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -56.9,
+    41.4
+   ],
+   "km": 100,
+   "islandKm2Within500": 0,
+   "continentWithin500": true
+  },
+  {
+   "at": [
+    -65.6,
+    48.7
+   ],
+   "km": 100,
+   "islandKm2Within500": 392,
+   "continentWithin500": true
+  }
+ ],
+ "land": {
+  "landPct": 24.5,
+  "earthPct": 29.2,
+  "continentalCrustPct": 22.5,
+  "bigLandmasses": [
+   {
+    "at": [
+     -82.1,
+     42.3
+    ],
+    "areaMkm2": 43.4,
+    "onPct": {
+     "continent": 96,
+     "arc": 2,
+     "ocean": 3
+    }
+   },
+   {
+    "at": [
+     29.9,
+     -98.6
+    ],
+    "areaMkm2": 33.9,
+    "onPct": {
+     "continent": 95,
+     "arc": 2,
+     "ocean": 3
+    }
+   },
+   {
+    "at": [
+     21.7,
+     -21.1
+    ],
+    "areaMkm2": 26.6,
+    "onPct": {
+     "continent": 90,
+     "arc": 6,
+     "ocean": 4
+    }
+   },
+   {
+    "at": [
+     -6.5,
+     74
+    ],
+    "areaMkm2": 13,
+    "onPct": {
+     "continent": 82,
+     "arc": 14,
+     "ocean": 5
+    }
+   }
+  ],
+  "islands": {
+   "count": 1722,
+   "areaMkm2": 7.96,
+   "byCrust": {
+    "ocean": 714,
+    "arc": 946,
+    "continent": 62
+   },
+   "byCrustMkm2": {
+    "continent": 0.42,
+    "arc": 6.08,
+    "ocean": 1.47
+   }
+  }
+ }
+}
