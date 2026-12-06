@@ -1,0 +1,140 @@
+{
+ "rasterWidth": 4096,
+ "originCheck": {
+  "agreePct": 100,
+  "samples": 131072
+ },
+ "engineStats": {
+  "water": {
+   "runoffMm": 447.52930359849904,
+   "toSeaShare": 0.9913102185065447,
+   "toBasinsShare": 0,
+   "lostShare": 0.008689798468572393,
+   "byOriginShare": {
+    "glacialFresh": 0.58,
+    "tectonicFresh": 0.39,
+    "salt": 0,
+    "pan": 0
+   },
+   "biggestLakesKm2": [
+    142818,
+    126700,
+    106909,
+    78346,
+    45702,
+    44478
+   ],
+   "cutCells": 308512,
+   "cutMaxKm": 2.721,
+   "cutMeanM": 8,
+   "reaches": 73631,
+   "points": 217360,
+   "biggestM3s": 231811.703125,
+   "freshLakes": 433,
+   "saltLakes": 0,
+   "pans": 0,
+   "lakeShare": 0.009726934040349858
+  },
+  "closedBasins": 604
+ },
+ "lakes": 949,
+ "totalKm2": 1022702,
+ "freshKm2": 1022702,
+ "saltKm2": 0,
+ "panKm2": 0,
+ "over10kKm2": 13,
+ "over100kKm2": 2,
+ "caspianKm2": 371000,
+ "biggest": [
+  {
+   "areaKm2": 138793,
+   "kind": "doce",
+   "lat": 48.9,
+   "lon": 7.3
+  },
+  {
+   "areaKm2": 122953,
+   "kind": "doce",
+   "lat": 16.1,
+   "lon": -105.3
+  },
+  {
+   "areaKm2": 78660,
+   "kind": "doce",
+   "lat": 43.5,
+   "lon": 6.2
+  },
+  {
+   "areaKm2": 43823,
+   "kind": "doce",
+   "lat": 6.7,
+   "lon": 76.3
+  },
+  {
+   "areaKm2": 43695,
+   "kind": "doce",
+   "lat": -81.4,
+   "lon": -17.2
+  },
+  {
+   "areaKm2": 36016,
+   "kind": "doce",
+   "lat": 27.5,
+   "lon": -12
+  },
+  {
+   "areaKm2": 33780,
+   "kind": "doce",
+   "lat": -73.8,
+   "lon": -146.7
+  },
+  {
+   "areaKm2": 33735,
+   "kind": "doce",
+   "lat": -86.1,
+   "lon": 0.9
+  },
+  {
+   "areaKm2": 28411,
+   "kind": "doce",
+   "lat": -71.3,
+   "lon": -151.9
+  },
+  {
+   "areaKm2": 22255,
+   "kind": "doce",
+   "lat": 39.3,
+   "lon": -86.6
+  },
+  {
+   "areaKm2": 14773,
+   "kind": "doce",
+   "lat": 7.5,
+   "lon": -105.4
+  },
+  {
+   "areaKm2": 12398,
+   "kind": "doce",
+   "lat": -73.8,
+   "lon": -139.5
+  },
+  {
+   "areaKm2": 11212,
+   "kind": "doce",
+   "lat": -69.3,
+   "lon": -148.6
+  },
+  {
+   "areaKm2": 8277,
+   "kind": "doce",
+   "lat": -73.8,
+   "lon": -43.2
+  },
+  {
+   "areaKm2": 7215,
+   "kind": "doce",
+   "lat": -68.6,
+   "lon": -8
+  }
+ ]
+}
