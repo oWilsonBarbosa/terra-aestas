@@ -1,0 +1,256 @@
+{
+ "seed": "9001",
+ "belts": {
+  "onBeltPct": 96,
+  "withOlderBeltPct": 88,
+  "byType": {
+   "HIMALAYAN": {
+    "landPct": 30.9,
+    "activeNowPct": 30,
+    "activeSpanMedianMyr": 44,
+    "instantPct": 30,
+    "over50MyrPct": 45,
+    "quietMedianMyr": 159,
+    "withOlderBeltPct": 90
+   },
+   "RIFT": {
+    "landPct": 15.9,
+    "activeNowPct": 20,
+    "activeSpanMedianMyr": 0,
+    "instantPct": 60,
+    "over50MyrPct": 29,
+    "quietMedianMyr": 75,
+    "withOlderBeltPct": 99
+   },
+   "ARC": {
+    "landPct": 3.4,
+    "activeNowPct": 22,
+    "activeSpanMedianMyr": 225,
+    "instantPct": 0,
+    "over50MyrPct": 92,
+    "quietMedianMyr": 122,
+    "withOlderBeltPct": 37
+   },
+   "ANDEAN": {
+    "landPct": 31.6,
+    "activeNowPct": 33,
+    "activeSpanMedianMyr": 27,
+    "instantPct": 27,
+    "over50MyrPct": 26,
+    "quietMedianMyr": 40,
+    "withOlderBeltPct": 96
+   },
+   "TRANSPRESSION": {
+    "landPct": 1,
+    "activeNowPct": 34,
+    "activeSpanMedianMyr": 10,
+    "instantPct": 48,
+    "over50MyrPct": 24,
+    "quietMedianMyr": 61,
+    "withOlderBeltPct": 99
+   },
+   "URAL": {
+    "landPct": 4,
+    "activeNowPct": 67,
+    "activeSpanMedianMyr": 95,
+    "instantPct": 9,
+    "over50MyrPct": 61,
+    "quietMedianMyr": 2,
+    "withOlderBeltPct": 94
+   },
+   "LARAMIDE": {
+    "landPct": 4.4,
+    "activeNowPct": 56,
+    "activeSpanMedianMyr": 14,
+    "instantPct": 40,
+    "over50MyrPct": 2,
+    "quietMedianMyr": 10,
+    "withOlderBeltPct": 84
+   },
+   "INTRAPLATE": {
+    "landPct": 4.9,
+    "activeNowPct": 6,
+    "activeSpanMedianMyr": 16,
+    "instantPct": 41,
+    "over50MyrPct": 2,
+    "quietMedianMyr": 48,
+    "withOlderBeltPct": 100
+   }
+  }
+ },
+ "reliefByQuiet": [
+  {
+   "quietMyr": "ativo",
+   "cells": 1060,
+   "reliefMedianKm": 2.48,
+   "reliefP90Km": 3.81
+  },
+  {
+   "quietMyr": "10–50",
+   "cells": 235,
+   "reliefMedianKm": 0.84,
+   "reliefP90Km": 1.92
+  },
+  {
+   "quietMyr": "50–150",
+   "cells": 168,
+   "reliefMedianKm": 0.6,
+   "reliefP90Km": 0.75
+  },
+  {
+   "quietMyr": "150–300",
+   "cells": 1193,
+   "reliefMedianKm": 0.24,
+   "reliefP90Km": 0.52
+  },
+  {
+   "quietMyr": "300–450",
+   "cells": 309,
+   "reliefMedianKm": 0.11,
+   "reliefP90Km": 0.19
+  },
+  {
+   "quietMyr": ">450",
+   "cells": 178,
+   "reliefMedianKm": 0.04,
+   "reliefP90Km": 0.11
+  }
+ ],
+ "plainReliefKm": 0,
+ "roots": {
+  "oldOnTopMkm2": 3.2,
+  "oldBeneathMkm2": 10,
+  "oldAnyPctOfLand": 11,
+  "oldestLastActiveMyrAgo": 2300,
+  "beltsStartedDuringS2AssemblyMkm2": 23.1,
+  "beltsStartedBefore400Mkm2": 1,
+  "startHistogramMkm2": [
+   [
+    0,
+    0
+   ],
+   [
+    100,
+    0.1
+   ],
+   [
+    200,
+    0.1
+   ],
+   [
+    300,
+    0.9
+   ],
+   [
+    400,
+    0.6
+   ],
+   [
+    500,
+    1.4
+   ],
+   [
+    600,
+    2.7
+   ],
+   [
+    700,
+    4.6
+   ],
+   [
+    800,
+    8.3
+   ],
+   [
+    900,
+    13.2
+   ],
+   [
+    1000,
+    24.7
+   ],
+   [
+    1100,
+    53.8
+   ]
+  ]
+ },
+ "himalayanMkm2": 56,
+ "tallest": [
+  {
+   "reliefKm": 6.95,
+   "type": "RIFT",
+   "startedMyrAgo": 92,
+   "lastMyrAgo": 0,
+   "under": "LARAMIDE"
+  }
+ ],
+ "fromBehind": {
+  "headOnPct": 50,
+  "behindPct": 23,
+  "reversePct": 27,
+  "headOn": {
+   "lowerCmYr": 3.2,
+   "upperTowardCmYr": 2.1
+  },
+  "behind": {
+   "lowerCmYr": 3.9,
+   "upperAwayCmYr": 1.1
+  },
+  "biggestBehind": [
+   [
+    "87→90",
+    3202
+   ],
+   [
+    "91→90",
+    2502
+   ],
+   [
+    "86→79",
+    1301
+   ],
+   [
+    "88→79",
+    1201
+   ],
+   [
+    "88→89",
+    901
+   ],
+   [
+    "88→79 (continente)",
+    600
+   ]
+  ]
+ },
+ "sutures": {
+  "sutureLandPct": 65,
+  "landNearSuturePct": 80,
+  "riftMarginNearSuturePct": 90,
+  "failedArmNearSuturePct": 83,
+  "riftMarginMkm2": 16.3,
+  "failedArmMkm2": 4.6,
+  "riftsWeakMedianPct": 55,
+  "myrFromSutureToNextRift": [
+   37,
+   118,
+   40,
+   20,
+   10,
+   30,
+   31,
+   17,
+   69,
+   47,
+   79,
+   77,
+   50
+  ]
+ },
+ "events": {
+  "slabFlat": 105,
+  "collisions": 41,
+  "sutures": 13
+ }
+}
