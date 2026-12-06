@@ -41,6 +41,7 @@ C1 cobre o polo. Na página, o Export usa o centro da vista de mapa: arraste o m
 | `altura-16bit.png` | altura com fundo do mar (16 bits) | preto −11 km, branco +9 km, nível do mar a 55 % |
 | `terra-altura-16bit.png` | só a terra (16 bits) | mar preto, terra de 0 a +9 km |
 | `mascara-terra.png` | terra branca (lagos contam como terra), mar preto | |
+| `idade-do-oceano-hoje.png` | idade do fundo do mar hoje (vermelho novo, azul velho, violeta escuro acima de 200 Ma), pontos quentes e seus rastros; legenda em `idade-do-oceano-legenda.png` (Log 19) | 0 a 200 Ma |
 
 ## O mundo
 
