@@ -16,7 +16,8 @@ placas, depois o relevo, o clima, os rios, as rochas e o que a terra pode alimen
 ## Abrir o mundo
 
 `terra-aestas.orogen` é o arquivo de planeta: a história inteira e o presente em detalhe. Com 158 MB, ele passa do limite
-de 100 MB do git, então fica na página **Releases** deste repositório. Baixe e abra
+de 100 MB do git, então fica no release [v1.0-9001](https://github.com/oWilsonBarbosa/terra-aestas/releases/tag/v1.0-9001)
+([baixar direto](https://github.com/oWilsonBarbosa/terra-aestas/releases/download/v1.0-9001/terra-aestas.orogen)). Baixe e abra
 [evolution.html](https://orogen.studio/evolution) → **Load planet…** e escolha o arquivo. Dali dá para ver cada momento da
 história, todas as camadas (relevo, satélite, clima, Köppen, rios, rochas, depósitos, agricultura) e exportar qualquer mapa
 em qualquer projeção pelo painel Export.
